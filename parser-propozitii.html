@@ -15,7 +15,7 @@ h1{font-size:clamp(25px,4vw,34px);margin:0 0 6px}h2{margin:0 0 8px;font-size:21p
 .feedback{padding:14px;border-radius:12px;background:#edf5fc;min-height:48px;margin-top:12px}.feedback.good{background:#e0f5ea;color:#165f3b}.feedback.bad{background:#fff2e0;color:#854b07}
 textarea{width:100%;padding:12px;border:1px solid #aacbe5;border-radius:12px;font:inherit;min-height:85px}small{color:#52667b}
 @media(max-width:560px){.card{padding:15px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-</style></head>
+</style><script src="/activity-catalog.js"></script><script src="/activity-store.js"></script><script src="/activity-core.js"></script></head>
 <body><main class="page">
 <section class="card"><h1>🧩 Parser de propoziții</h1><p class="muted">Laboratorul lui ROBO-CIP: construiește, verifică și explică propoziții.</p>
 <div class="ageRow" id="ages" aria-label="Alege vârsta">
@@ -438,6 +438,8 @@ $("clear").onclick=()=>{values=PACKS[age].roles.map(()=>null);selected=0;success
 $("next").onclick=()=>{if(success&&index<PACKS[age].questions.length-1){index++;load()}};
 $("save").onclick=()=>{try{localStorage.setItem("roboCip:parser:"+age+":reflection",$("answer").value);$("saveStatus").textContent="Reflecția a fost salvată în acest browser."}catch(e){$("saveStatus").textContent="Salvarea nu este disponibilă. Poți copia textul."}};
 ages.forEach(b=>b.onclick=()=>chooseAge(b.dataset.age));let stored=null;try{stored=localStorage.getItem("roboCip:ageTrack")}catch(e){}chooseAge(PACKS[queryAge]?queryAge:stored);
+
+InventopiaActivity.register({capture:()=>({index,values:[...values],selected,sentenceType,frontTime,dialogue,completed:[...completedByAge[age]]}),step:()=>index,restore:s=>{if(!Number.isInteger(s.index)||s.index<0||s.index>=PACKS[age].questions.length)return;index=s.index;load();if(Array.isArray(s.values)&&s.values.length===values.length&&s.values.every(v=>v===null||typeof v==='string'))values=s.values.slice();selected=Number.isInteger(s.selected)?Math.max(0,Math.min(values.length-1,s.selected)):0;sentenceType=['statement','question','exclamation'].includes(s.sentenceType)?s.sentenceType:'statement';frontTime=!!s.frontTime;dialogue=!!s.dialogue;setPunctuation(sentenceType);if(Array.isArray(s.completed))completedByAge[age]=new Set(s.completed.filter(v=>typeof v==='string'));success=!!InventopiaActivity.record?.checks?.[index]?.passed;render();$('next').hidden=!success||index===PACKS[age].questions.length-1;},check:b=>b.id==='check'?{ok:success,step:index,total:PACKS[age].questions.length}:null});
 })();
 </script><script src="/js/robo-menu-button.js"></script><script src="/js/activity-log.js"></script>
 <script>if(typeof roboLogActivity==="function")roboLogActivity({title:"Parser de propoziții",module:"Algoritmi lingvistici",type:"Structură și sens"});</script>

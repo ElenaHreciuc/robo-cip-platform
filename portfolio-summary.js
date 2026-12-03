@@ -1,12 +1,12 @@
 (function(g){'use strict';
+const safeGet=(storage,key)=>{try{return storage?.getItem(key)||null}catch{return null}};
 const journeyKey='roboCip:explore:student-journey.html';
 const specs=[
 ['roboCity','🏙️ Constructor de orașe 3D','/resources/constructor-3d.html','array'],
 ['roboCip:rhythmPortfolio','🥁 Laboratorul ritmurilor','/resources/laborator-ritmuri.html','array'],
 ['roboCip:stories','🎬 Constructor de povești','/resources/constructor-povesti.html','array'],
 ['roboCip:steamMissions','🌍 Misiuni STEAM din viața reală','/learner.html?moduleId=programare-vizuala','array'],
-['reflectionNotes','🗣️ Reflecțiile elevului','/portofolio.html','array'],
-['shadowObs','🌤️ Observații asupra umbrelor','/resources/portofolio.html','array']
+['reflectionNotes','🗣️ Reflecțiile elevului','/resources/reflection-talk.html','array']
 ];
 const individual=[
 ['roboCip:transform:','🔷 Mașina transformărilor','/resources/masina-transformari.html'],
@@ -15,11 +15,11 @@ const individual=[
 const labs=[
 ['pod-inteligent','🌉 Podul Inteligent'],['parghii-echilibru','⚖️ Pârghii și echilibru'],['lumina-umbre','☀️ Lumina și umbrele'],['corpuri-geometrice','📐 Corpuri geometrice']
 ];
-function read(storage){const cards=[];for(const [key,title,url] of specs){try{const items=JSON.parse(storage.getItem(key)||'[]');if(Array.isArray(items))for(const record of items)cards.push({key,title,url,record})}catch(e){}}
-for(const [prefix,title,url] of individual)for(const age of ['7-8','8-9','9-10']){const val=storage.getItem(prefix+age);if(val&&val.trim())cards.push({key:prefix+age,title,url,record:{age,description:val}})}
-for(const [id,title] of labs)for(const age of ['7-8','8-9','9-10']){const val=storage.getItem('roboCip:engineering:'+id+':'+age);if(val&&val.trim())cards.push({key:id+':'+age,title,url:'/resources/'+id+'.html',record:{age,description:val}})}
+function read(storage){const cards=[];for(const [key,title,url] of specs){try{const items=JSON.parse(safeGet(storage,key)||'[]');if(Array.isArray(items))for(const record of items)cards.push({key,title,url,record})}catch(e){}}
+for(const [prefix,title,url] of individual)for(const age of ['7-8','8-9','9-10']){const val=safeGet(storage,prefix+age);if(val&&val.trim())cards.push({key:prefix+age,title,url,record:{age,description:val}})}
+for(const [id,title] of labs)for(const age of ['7-8','8-9','9-10']){const val=safeGet(storage,'roboCip:engineering:'+id+':'+age);if(val&&val.trim())cards.push({key:id+':'+age,title,url:'/resources/'+id+'.html',record:{age,description:val}})}
 try {
-  const journey=JSON.parse(storage.getItem(journeyKey)||'{}');
+  const journey=JSON.parse(safeGet(storage,journeyKey)||'{}');
   if(journey && typeof journey==='object' && !Array.isArray(journey)) {
     const titles=['Jurnal de descoperire','Fișă de investigație','Plan de prototip și prezentare'];
     titles.forEach((title,stage)=>{
@@ -33,8 +33,16 @@ try {
     });
   }
 } catch(e) {}
+
+const rawSpecs=[['roboCip:parser:','Parser de propoziții','parser-propozitii',':reflection'],['roboCip:clinica:','Clinica de mesaje','clinica-mesaje',''],['roboCip:emotions:','Laborator emoții','laborator-emotii','']];
+for(const [prefix,title,id,suffix]of rawSpecs)for(const age of ['7-8','8-9','9-10']){const value=safeGet(storage,prefix+age+suffix);if(value?.trim())cards.push({key:prefix+age+suffix,title,url:'/resources/'+id+'.html?age='+age,record:{age,description:value}})}
+for(const [prefix,id,title]of [['satellites','sateliti-pamant','Sateliți și Pământul'],['weather','jurnal-meteo','Vremea și observațiile'],['nature','ecosisteme','Ecosisteme și biodiversitate'],['recycle','reciclare-materiale','Reciclare și materiale']])for(const age of ['7-8','8-9','9-10']){const k='roboCip:science:'+prefix+':'+age,value=safeGet(storage,k);if(value?.trim())cards.push({key:k,title,url:'/resources/'+id+'.html?age='+age,record:{age,description:value}})}
+for(const age of ['7-8','8-9','9-10'])for(let i=0;i<3;i++){for(const [prefix,id,title]of [['labels','eticheteaza-lumea','Etichetează lumea'],['grid','harta-grid','Harta Grid 5×5']]){const k='roboCip:'+prefix+':'+age+':'+i,value=safeGet(storage,k);if(value?.trim())cards.push({key:k,title,url:'/resources/'+id+'.html?age='+age,record:{age,description:value}})}}
+const workTitles={'creative-center':'Misiuni creative','free-sandbox':'Explorare liberă','interdisciplinar-hub':'Hub interdisciplinar','story-engine':'Povești interactive'};
+for(const [id,title]of Object.entries(workTitles)){const k='roboCip:explore:'+id+'.html';try{const data=JSON.parse(safeGet(storage,k)||'{}');for(let stage=0;stage<3;stage++){const r=data?.[stage];if(r&&typeof r.answer==='string'&&r.answer.trim())cards.push({key:k,title:title+' · provocarea '+(stage+1),url:'/'+id+'.html?stage='+stage,record:{...r,description:r.answer,finished:r.finished===true}})}}catch{}}
+try{for(let i=0;i<storage.length;i++){const k=storage.key(i);if(!k?.startsWith('inventopia:activity:'))continue;try{const r=JSON.parse(safeGet(storage,k)||'null');if(!r||r.version!==1||!r.id||!r.age||!r.model||!r.form)continue;const text=['notes','answer','reflection','q1','q2','q3'].map(id=>r.form[id]).filter(v=>typeof v==='string'&&v.trim()).join(' · ');if(!text&&!Object.keys(r.model).length)continue;const entry=typeof InventopiaCatalog==='object'&&InventopiaCatalog.resolve(r.id);cards.push({key:k,title:r.title||r.id,url:entry?InventopiaCatalog.link(entry,r.age):'/activitati.html',record:{age:r.age,date:r.updatedAt,description:text||'Model salvat: '+JSON.stringify(r.model),finished:r.completed===true,verified:r.verified===true}})}catch{}}}catch{}
 return cards}
-function flat(item){const r=item.record||{},str=(v)=>typeof v==='string'?v:'',parts=[];for(const k of ['title','description','notes','reflection','activity','q1','q2','q3'])if(str(r[k]).trim())parts.push(str(r[k]).trim());if(r.id)parts.push('Misiune: '+r.id);if(r.heights&&Array.isArray(r.heights))parts.push('Cuburi: '+r.heights.reduce((a,b)=>a+(Number(b)||0),0));if(r.A&&r.B)parts.push('Ritmuri A/B: '+r.A.filter(Boolean).length+'/'+r.B.filter(Boolean).length+' sunete');if(r.scenes)parts.push('Scene: '+r.scenes.length);if(r.values)parts.push('Valori: '+JSON.stringify(r.values));return parts.join(' · ').slice(0,430)||'Produs salvat'}
+function flat(item){const r=item.record||{},str=(v)=>typeof v==='string'?v:'',parts=[];for(const k of ['title','description','notes','reflection','text','activity','q1','q2','q3'])if(str(r[k]).trim())parts.push(str(r[k]).trim());if(r.id)parts.push('Misiune: '+r.id);if(r.heights&&Array.isArray(r.heights))parts.push('Cuburi: '+r.heights.reduce((a,b)=>a+(Number(b)||0),0));if(r.A&&r.B)parts.push('Ritmuri A/B: '+r.A.filter(Boolean).length+'/'+r.B.filter(Boolean).length+' sunete');if(r.scenes)parts.push('Scene: '+r.scenes.length);if(r.values)parts.push('Valori: '+JSON.stringify(r.values));return parts.join(' · ').slice(0,430)||'Produs salvat'}
 function render(target,items) {
   target.replaceChildren();
   if(!items.length) {
@@ -69,9 +77,9 @@ function render(target,items) {
       card.appendChild(details);
       const small=document.createElement('small');
       const meta=[r.age?'Vârsta: '+r.age:'',r.date?'Salvat: '+r.date:''].filter(Boolean);
-      if(item.key===journeyKey) {
+      if(item.key===journeyKey || item.key.startsWith('inventopia:activity:') || item.key.startsWith('roboCip:explore:')) {
         if(r.student) meta.push('Explorator: '+r.student);
-        meta.push('Stare: '+(r.finished?'Finalizat':'În lucru'));
+        meta.push('Stare: '+(r.verified?'Verificat în model':r.finished?'Finalizat':'În lucru'));
       }
       small.textContent=meta.join(' · ');
       card.appendChild(small);

@@ -13,7 +13,7 @@ h1{font-size:clamp(25px,4vw,34px);margin:0 0 8px}h2{font-size:21px;margin:4px 0 
 .ml-explainer{margin:14px 0 18px;padding:16px 18px;background:linear-gradient(135deg,#eef8ff,#f8fcff);border:1px solid #bfdcf0;border-left:4px solid #2d90c6;border-radius:15px}.ml-explainer h3{margin:0 0 9px;color:#15547e;font-size:18px}.ml-explainer p{line-height:1.55;margin:8px 0}.ml-explainer ol{padding-left:24px;margin:8px 0;line-height:1.6}.ml-explainer .ml-disclaimer{font-size:13px;color:#4c6478}.status{padding:14px;background:#edf6fc;border-radius:13px;margin-top:14px;min-height:55px}.status.good{background:#def4e5;color:#165636}.status.warn{background:#fff1dd;color:#7a4812}
 select,textarea{font:inherit;border:1px solid #adcbe4;border-radius:12px;padding:11px}select{max-width:100%;width:100%;margin:8px 0}textarea{min-height:85px;width:100%}
 small{color:#5b7087}@media(max-width:540px){.panel{padding:15px}.grid{grid-template-columns:1fr}}
-</style></head><body><main>
+</style><script src="/activity-catalog.js"></script><script src="/activity-store.js"></script><script src="/activity-core.js"></script></head><body><main>
 <section class="panel"><h1>🤖 Etichetează lumea</h1><p class="muted">Laboratorul ROBO-CIP: observă, grupează, verifică și explică deciziile.</p>
 <div class="row" aria-label="Alege vârsta elevului" id="ages">
 <button class="age" data-age="7-8" aria-pressed="false">7–8 ani · Descopăr</button>
@@ -69,6 +69,8 @@ $("criterion").onchange=e=>{round=Number(e.target.value);load()};
 $("save").onclick=()=>{try{localStorage.setItem("roboCip:labels:"+age+":"+round,$("reflection").value);$("saveMessage").textContent="Reflecția a fost salvată în acest browser."}catch(e){$("saveMessage").textContent="Nu se poate salva. Copiază textul înainte de a ieși."}};
 document.querySelectorAll("[data-age]").forEach(b=>b.onclick=()=>chooseAge(b.dataset.age));
 const requested=new URLSearchParams(location.search).get("age");let stored=null;try{stored=localStorage.getItem("roboCip:ageTrack")}catch(e){}chooseAge(DATA[requested]?requested:stored);
+
+InventopiaActivity.register({capture:()=>({round,placements:[...placements]}),step:()=>round,restore:s=>{if(!Number.isInteger(s.round)||s.round<0||s.round>=DATA[age].rounds.length)return;round=s.round;load();const d=DATA[age].rounds[round];if(Array.isArray(s.placements)&&s.placements.length===d.items.length&&s.placements.every(v=>v===null||Number.isInteger(v)&&v>=0&&v<d.categories.length))placements=s.placements.slice();render();},check:b=>b.id==='check'?{ok:placements.every((v,i)=>v===DATA[age].rounds[round].items[i][1]),step:round,total:DATA[age].rounds.length}:null});
 })();
 </script>
 <script src="/js/robo-menu-button.js"></script><script src="/js/activity-log.js"></script>

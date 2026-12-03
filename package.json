@@ -4,19 +4,19 @@
   "main": "app.js",
   "scripts": {
     "start": "node app.js",
-    "dev": "nodemon app.js",
-    "test": "node --test test/student-journey.test.cjs"
+    "dev": "node scripts/dev-server.cjs",
+    "test": "node --test test/*.test.cjs"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
     "express": "^4.19.0",
-    "pg": "^8.13.1",
-    "nodemailer": "^6.10.1"
+    "nodemailer": "^6.10.1",
+    "pg": "^8.13.1"
   },
   "devDependencies": {
+    "linkedom": "^0.18.15",
     "nodemon": "^3.0.0"
   }
 }
-
