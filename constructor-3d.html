@@ -120,7 +120,7 @@
     opacity: 0.8;
   }
 .agebar,.tools,.metrics{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0}.agebar button,.tools button{padding:10px 12px;border-radius:11px;background:#e0f4e8;color:#135f4c}.agebar button[aria-pressed=true],.tools button[aria-pressed=true]{background:#16836d;color:white}.tile{width:auto;aspect-ratio:1;height:auto;min-width:0}.grid{grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}.tile .block{inset:auto 20% 14%;height:var(--h);border-radius:2px;box-shadow:inset -8px 0 #0002,3px 4px 5px #0003;transition:height .2s}.tile .block:before{content:"";position:absolute;left:0;top:-9px;height:10px;width:100%;background:inherit;filter:brightness(1.2);transform:skewX(-30deg)}.levelmark{position:absolute;top:2px;right:3px;font-weight:700;background:white;border-radius:6px;padding:1px 5px;color:#174739;font-size:12px}.metrics span{background:#e5f5ed;border-radius:10px;padding:5px 9px}.status{background:#eef7ef;border-radius:12px;padding:12px;line-height:1.5}.status.warn{background:#fff0db}.status.good{background:#ddf4e1}.color{width:38px;height:38px}.intro{font-size:16px}.road-tile{background:#e1eaf0;border-color:#92aabd}.road-symbol{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:clamp(23px,4vw,42px);font-weight:900;color:#425c6d;text-shadow:0 1px #fff}.tile:focus-visible,button:focus-visible{outline:3px solid #f6a53c;outline-offset:2px}@media(max-width:700px){.layout{grid-template-columns:1fr}.grid{gap:5px}.page{max-width:100%}}</style>
-</head>
+<script src="/activity-catalog.js"></script><script src="/activity-store.js"></script><script src="/activity-core.js"></script></head>
 
 <body>
 <div class="page">
@@ -205,6 +205,8 @@ $('clearBtn').onclick=()=>{history.push(cells.map(x=>({...x})));cells.forEach(x=
 $('verifyBtn').onclick=()=>{let n=totals(),ok=levels[age].check(n);status(ok?"Felicitări! Ai îndeplinit misiunea.":"Mai ai de lucru: "+n.buildings+" clădiri, "+n.blocks+" cuburi, "+n.colors+" culori, "+n.roads+" celule de stradă; cea mai mare rețea conectată are "+n.longestRoad+" celule și înălțimea maximă este "+n.max+".",ok?"good":"warn")};
 $('saveBtn').onclick=()=>{const n=totals();if(!n.blocks){status("Construiește înainte să salvezi.","warn");return}try{let saved=JSON.parse(localStorage.getItem("roboCity")||"[]");if(!Array.isArray(saved))throw Error("format");saved.push({layout:cells.map(x=>x.height?x.color:null),heights:cells.map(x=>x.height),gridSize:6,roads:cells.map(x=>x.road?{kind:x.road,turn:x.turn}:null),age,date:new Date().toLocaleString("ro-RO")});localStorage.setItem("roboCity",JSON.stringify(saved));status("Orașul a fost salvat în portofoliul local.","good")}catch(e){status("Salvarea nu a reușit.","warn")}};
 let stored="";try{stored=localStorage.getItem("roboCip:ageTrack")||""}catch(e){}select(new URLSearchParams(location.search).get("age")||stored);render();
+
+InventopiaActivity.register({capture:()=>({cells:JSON.parse(JSON.stringify(cells)),tool,currentColor}),restore:s=>{if(!Array.isArray(s.cells)||s.cells.length!==36||!s.cells.every(c=>c&&Number.isInteger(c.height)&&c.height>=0&&c.height<=6&&colors.includes(c.color)&&[null,'h','v','corner','diag','join'].includes(c.road)))return;cells=JSON.parse(JSON.stringify(s.cells));if(colors.includes(s.currentColor))currentColor=s.currentColor;render();},check:b=>b.id==='verifyBtn'?{ok:levels[age].check(totals())}:null});
 })();</script>
 
 <!-- Buton global Meniu ROBO-CIP -->

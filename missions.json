@@ -1,141 +1,288 @@
 [
   {
-    "id": "eticheteaza-lumea",
+    "id": "parser-propozitii",
     "moduleId": "algoritmi-lingvistici",
-    "title": "Etichetează Lumea",
-    "durationMinutes": 45,
-    "ageRange": "7 ani",
-    "gradeLevel": "I",
-    "stepsShort": [
-      "Alege obiecte și decide dacă sunt exemple bune sau neclare.",
-      "Pune obiectele în „cutia de exemple” a lui ROBO-CIP.",
-      "Testează robotul cu imagini noi și discută de ce a greșit sau a avut dreptate."
+    "title": "Parser de propoziții",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
     ],
-    "creativePrompt": "Inventeză un obiect nou pentru robot. Cum arată și în ce categorie crezi că l-ar pune?",
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Subliniezi verbele și subiectele.",
+      "Arăți cum se schimbă sensul când schimbi ordinea.",
+      "Clarifici propoziții ambigue."
+    ],
+    "creativePrompt": "Provocare: găsește o propoziție cu 2 sensuri și repar-o.",
+    "aliases": [
+      "programatorul-de-gramatica"
+    ],
     "resources": [
       {
-        "label": "Simulator ML – Etichetează Lumea",
+        "label": "Parser de propoziții",
+        "url": "/resources/parser-propozitii.html"
+      }
+    ]
+  },
+  {
+    "id": "eticheteaza-lumea",
+    "moduleId": "algoritmi-lingvistici",
+    "title": "Etichetează lumea",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Alegi 3 criterii.",
+      "Etichetezi 10 obiecte.",
+      "Discuți despre criterii nedrepte."
+    ],
+    "creativePrompt": "Provocare: schimbă criteriul și compară deciziile.",
+    "aliases": [],
+    "resources": [
+      {
+        "label": "Etichetează lumea",
         "url": "/resources/eticheteaza-lumea.html"
       }
     ]
   },
   {
-    "id": "copy-paste-logic",
+    "id": "clinica-mesaje",
     "moduleId": "algoritmi-lingvistici",
-    "title": "Copy–Paste Logic și Excepții",
-    "durationMinutes": 45,
-    "ageRange": "7 ani",
-    "gradeLevel": "I",
-    "stepsShort": [
-      "Aplică o regulă simplă de transformare (ex. singular → plural).",
-      "Observă unde regula funcționează și unde apar cuvinte „ciudate”.",
-      "Găsește excepții și creează mini-reguli noi pentru ele."
+    "title": "Clinica de mesaje",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
     ],
-    "creativePrompt": "Gândește-te la un cuvânt pentru care regula nu funcționează. Cum ai explica robotului de ce este o excepție?",
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Identifici un mesaj care poate răni.",
+      "Îl rescrii empatic.",
+      "Explici schimbările."
+    ],
+    "creativePrompt": "Provocare: propune 2 variante – una scurtă și una super clară.",
+    "aliases": [
+      "debugging-creativ"
+    ],
     "resources": [
       {
-        "label": "Mașina de Transformări",
-        "url": "/resources/masina-transformari.html"
+        "label": "Clinica de mesaje",
+        "url": "/resources/clinica-mesaje.html"
       }
     ]
   },
   {
-    "id": "povestea-algoritmului",
+    "id": "laborator-emotii",
     "moduleId": "algoritmi-lingvistici",
-    "title": "Povestea Algoritmului",
-    "durationMinutes": 45,
-    "ageRange": "7 ani",
-    "gradeLevel": "I",
-    "stepsShort": [
-      "Alege acțiunile principale dintr-o poveste simplă.",
-      "Așază acțiunile în ordine pe o „bandă de film”.",
-      "Rulează povestea și corectează pașii care nu au sens."
+    "title": "Laborator emoții",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
     ],
-    "creativePrompt": "Creează o mică poveste despre ROBO-CIP. Scrie pașii ca într-un program: mai întâi..., apoi..., la final...",
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Asociezi emoții cu situații.",
+      "Compari 2 contexte.",
+      "Găsești cuvinte care schimbă tonul."
+    ],
+    "creativePrompt": "Provocare: rescrie aceeași propoziție în 3 tonuri diferite.",
+    "aliases": [
+      "robotul-care-recunoaste-emotii"
+    ],
     "resources": [
       {
-        "label": "Constructor de Povești",
-        "url": "/resources/curand.html"
+        "label": "Laborator emoții",
+        "url": "/resources/laborator-emotii.html"
       }
     ]
   },
   {
-    "id": "programatorul-de-gramatica",
+    "id": "reflection-talk",
     "moduleId": "algoritmi-lingvistici",
-    "title": "Programatorul de Gramatică",
-    "durationMinutes": 45,
-    "ageRange": "7 ani",
-    "gradeLevel": "I",
-    "stepsShort": [
-      "Trage cuvintele potrivite în sloturile propoziției (cine? ce face? unde? când?).",
-      "Observă cum se schimbă sensul dacă muți piesele.",
-      "Repară propozițiile care nu au structură clară."
+    "title": "Jurnal de reflecție",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
     ],
-    "creativePrompt": "Inventeză o propoziție amuzantă pentru ROBO-CIP, dar păstrează ordinea logică (cine – ce face – unde – când).",
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Ce a fost ușor și greu?",
+      "Dă un exemplu de regulă/excepție.",
+      "Cum îmbunătățești data viitoare?"
+    ],
+    "creativePrompt": "Provocare: explică în 30 secunde ce e o excepție.",
+    "aliases": [],
     "resources": [
       {
-        "label": "Parser de propoziții",
-        "url": "/resources/curand.html"
+        "label": "Jurnal de reflecție",
+        "url": "/resources/reflection-talk.html"
       }
     ]
   },
   {
-    "id": "debugging-creativ",
+    "id": "transformari-cuvinte",
     "moduleId": "algoritmi-lingvistici",
-    "title": "Debugging Creativ — Reparați mesajul robotului",
-    "durationMinutes": 45,
-    "ageRange": "7 ani",
-    "gradeLevel": "I",
-    "stepsShort": [
-      "Citește mesajul amestecat sau ciudat al lui ROBO-CIP.",
-      "Găsește tipul de eroare (ordine, lipsă, potrivire, sens).",
-      "Rearanjează și corectează mesajul, apoi explică de ce e varianta mai bună."
+    "title": "Mașina cuvintelor",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
     ],
-    "creativePrompt": "Scrie un mesaj scurt intenționat „stricat” pentru colegul tău și roagă-l să îl repare explicând ce tip de eroare a găsit.",
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Citește provocarea pentru vârsta ta.",
+      "Construiește și testează soluția.",
+      "Explică rezultatul și salvează."
+    ],
+    "creativePrompt": "Explică ce ai schimbat și ce ai observat.",
+    "aliases": [
+      "copy-paste-logic"
+    ],
     "resources": [
       {
-        "label": "Clinica de Mesaje",
-        "url": "/resources/curand.html"
+        "label": "Mașina cuvintelor",
+        "url": "/resources/transformari-cuvinte.html"
       }
     ]
   },
   {
-    "id": "robotul-care-recunoaste-emotii",
-    "moduleId": "algoritmi-lingvistici",
-    "title": "Robotul care recunoaște emoții — ML și empatie",
-    "durationMinutes": 45,
-    "ageRange": "7 ani",
-    "gradeLevel": "I",
-    "stepsShort": [
-      "Arată robotului exemple de fețe cu expresii diferite.",
-      "Testează modelul cu expresii noi și decide dacă răspunsul e corect sau nu.",
-      "Discută de ce robotul poate greși și de ce nu putem ști sigur cum se simte cineva doar din expresie."
-    ],
-    "creativePrompt": "Desenează o față cu o expresie ambiguă. Ce ar spune robotul? Ce ai spune tu?",
-    "resources": [
-      {
-        "label": "Laboratorul Emoțiilor",
-        "url": "/resources/curand.html"
-      }
-    ]
-  },
-  {
-    "id": "robot-navigator",
+    "id": "harta-grid",
     "moduleId": "cartografie-digitala",
-    "title": "Robot Navigator pe harta grilă",
-    "durationMinutes": 45,
-    "ageRange": "7 ani",
-    "gradeLevel": "I",
-    "stepsShort": [
-      "Privește harta grilă 5×5 și află unde este ROBO-CIP.",
-      "Planifică pașii (sus, jos, stânga, dreapta) până la destinație.",
-      "Rulează traseul și corectează pașii greșiți."
+    "title": "Harta Grid 5×5",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
     ],
-    "creativePrompt": "Desenează o hartă simplă a clasei sau a camerei tale și scrie pașii pe care i-ar face ROBO-CIP ca să ajungă la un obiect.",
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Găsește robotul și ținta.",
+      "Apasă săgețile pentru traseu.",
+      "Rulează și repară dacă ai greșit."
+    ],
+    "creativePrompt": "Desenează și tu o hartă mică.",
+    "aliases": [
+      "robot-navigator"
+    ],
     "resources": [
       {
-        "label": "Harta Interactivă",
+        "label": "Harta Grid 5×5",
         "url": "/resources/harta-grid.html"
+      }
+    ]
+  },
+  {
+    "id": "sateliti-pamant",
+    "moduleId": "cartografie-digitala",
+    "title": "Sateliți și Pământul",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Deschide imaginea orașului.",
+      "Găsește un parc sau un râu.",
+      "Spune ce ai observat."
+    ],
+    "creativePrompt": "Spune ce ai descoperit în activitate.",
+    "aliases": [],
+    "resources": [
+      {
+        "label": "Sateliți și Pământul",
+        "url": "/resources/sateliti-pamant.html"
+      }
+    ]
+  },
+  {
+    "id": "jurnal-meteo",
+    "moduleId": "cartografie-digitala",
+    "title": "Vremea și observațiile",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Privește harta norilor.",
+      "Compară două zone.",
+      "Scrie cum este vremea."
+    ],
+    "creativePrompt": "Spune ce ai descoperit în activitate.",
+    "aliases": [],
+    "resources": [
+      {
+        "label": "Vremea și observațiile",
+        "url": "/resources/jurnal-meteo.html"
+      }
+    ]
+  },
+  {
+    "id": "reciclare-materiale",
+    "moduleId": "cartografie-digitala",
+    "title": "Reciclare și materiale",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Recunoaște materialul.",
+      "Alege containerul potrivit.",
+      "Verifică răspunsul."
+    ],
+    "creativePrompt": "Spune ce ai descoperit în activitate.",
+    "aliases": [
+      "robotul-ecologist"
+    ],
+    "resources": [
+      {
+        "label": "Reciclare și materiale",
+        "url": "/resources/reciclare-materiale.html"
+      }
+    ]
+  },
+  {
+    "id": "ecosisteme",
+    "moduleId": "cartografie-digitala",
+    "title": "Ecosisteme și biodiversitate",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Găsește o pădure și un câmp.",
+      "Compară culorile.",
+      "Spune ce este diferit."
+    ],
+    "creativePrompt": "Spune ce ai descoperit în activitate.",
+    "aliases": [],
+    "resources": [
+      {
+        "label": "Ecosisteme și biodiversitate",
+        "url": "/resources/ecosisteme.html"
       }
     ]
   },
@@ -143,99 +290,203 @@
     "id": "misiunea-satelitului",
     "moduleId": "cartografie-digitala",
     "title": "Misiunea Satelitului",
-    "durationMinutes": 60,
-    "ageRange": "7 ani",
-    "gradeLevel": "I",
-    "stepsShort": [
-      "Analizează harta și găsește platforma unde trebuie instalat satelitul.",
-      "Planifică traseul până la platformă, inclusiv urcarea pe un nivel superior.",
-      "Construiește baza satelitului și testează stabilitatea."
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
     ],
-    "creativePrompt": "Imaginează-ți că satelitul tău vede orașul de sus. Descrie trei lucruri interesante pe care le observă.",
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Citește provocarea pentru vârsta ta.",
+      "Construiește și testează soluția.",
+      "Explică rezultatul și salvează."
+    ],
+    "creativePrompt": "Explică ce ai schimbat și ce ai observat.",
+    "aliases": [],
     "resources": [
       {
-        "label": "Simulator Misiunea Satelitului",
-        "url": "/resources/curand.html"
-      }
-    ]
-  },
-  {
-    "id": "robotul-ecologist",
-    "moduleId": "cartografie-digitala",
-    "title": "Robotul Ecologist — reciclare și clasificare ML",
-    "durationMinutes": 45,
-    "ageRange": "7 ani",
-    "gradeLevel": "I",
-    "stepsShort": [
-      "Antrenează robotul cu exemple clare de plastic, hârtie, metal și sticlă.",
-      "Testează robotul cu obiecte mixte sau ambigue.",
-      "Discută ce faci dacă nu ești sigur în ce pubelă se aruncă un obiect."
-    ],
-    "creativePrompt": "Desenează un „colț verde” al școlii tale și explică cum ar ajuta un robot ecologist în viața reală.",
-    "resources": [
-      {
-        "label": "Stația de Reciclare Inteligentă",
-        "url": "/resources/curand.html"
+        "label": "Misiunea Satelitului",
+        "url": "/resources/misiunea-satelitului.html"
       }
     ]
   },
   {
     "id": "gradinarul-digital",
     "moduleId": "cartografie-digitala",
-    "title": "Grădinarul Digital — frunze sănătoase și frunze afectate",
-    "durationMinutes": 45,
-    "ageRange": "7 ani",
-    "gradeLevel": "I",
-    "stepsShort": [
-      "Privește frunze diferite și decide care par sănătoase și care par afectate.",
-      "Antrenează robotul cu exemple clare, apoi testează-l cu frunze ambigue.",
-      "Discută de ce nu putem pune un diagnostic doar dintr-o imagine."
+    "title": "Grădinarul Digital",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
     ],
-    "creativePrompt": "Desenează o plantă din grădina ta preferată și scrie ce ai verifica înainte să spui că este bolnavă.",
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Citește provocarea pentru vârsta ta.",
+      "Construiește și testează soluția.",
+      "Explică rezultatul și salvează."
+    ],
+    "creativePrompt": "Explică ce ai schimbat și ce ai observat.",
+    "aliases": [],
     "resources": [
       {
-        "label": "Sera Inteligentă",
-        "url": "/resources/curand.html"
+        "label": "Grădinarul Digital",
+        "url": "/resources/gradinarul-digital.html"
       }
     ]
   },
   {
-    "id": "constructor-orase-3d",
+    "id": "constructor-3d",
     "moduleId": "proiectare-3d",
-    "title": "Constructorul de Orașe 3D",
-    "durationMinutes": 60,
-    "ageRange": "7 ani",
-    "gradeLevel": "I",
-    "stepsShort": [
-      "Alege forme 3D (cub, cilindru, prismă) pentru baza orașului.",
-      "Construiește clădiri pe niveluri și verifică stabilitatea lor.",
-      "Integrează clădirile într-un mic oraș 3D."
+    "title": "Constructor 3D",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
     ],
-    "creativePrompt": "Proiectează o clădire specială pentru ROBO-CIP în orașul tău 3D. Ce rol are și de ce ai ales formele respective?",
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Alegi elemente.",
+      "Le plasezi pe niveluri.",
+      "Testezi stabilitatea."
+    ],
+    "creativePrompt": "Provocare: proiectează un mini-oraș cu 3 zone.",
+    "aliases": [
+      "constructor-orase-3d"
+    ],
     "resources": [
       {
-        "label": "Atelierul de Arhitectură 3D",
+        "label": "Constructor 3D",
         "url": "/resources/constructor-3d.html"
       }
     ]
   },
   {
-    "id": "podul-inteligent",
+    "id": "pod-inteligent",
     "moduleId": "proiectare-3d",
     "title": "Podul Inteligent",
-    "durationMinutes": 60,
-    "ageRange": "7 ani",
-    "gradeLevel": "I",
-    "stepsShort": [
-      "Construiește un pod simplu peste un râu folosind piese de sprijin și platforme.",
-      "Testează podul cu un vehicul și observă unde este fragil.",
-      "Îmbunătățește structura și compară două variante de pod."
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
     ],
-    "creativePrompt": "Desenează un pod din orașul tău sau dintr-un oraș imaginar. Ce l-ar face „inteligent” în viziunea ta?",
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Ajustezi parametrii.",
+      "Observi și calculezi.",
+      "Verifici obiectivul."
+    ],
+    "creativePrompt": "Provocare: explică și îmbunătățește soluția.",
+    "aliases": [
+      "podul-inteligent"
+    ],
     "resources": [
       {
-        "label": "Laboratorul de Poduri",
-        "url": "/resources/curand.html"
+        "label": "Podul Inteligent",
+        "url": "/resources/pod-inteligent.html"
+      }
+    ]
+  },
+  {
+    "id": "parghii-echilibru",
+    "moduleId": "proiectare-3d",
+    "title": "Pârghii și echilibru",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Ajustezi parametrii.",
+      "Observi și calculezi.",
+      "Verifici obiectivul."
+    ],
+    "creativePrompt": "Provocare: explică și îmbunătățește soluția.",
+    "aliases": [],
+    "resources": [
+      {
+        "label": "Pârghii și echilibru",
+        "url": "/resources/parghii-echilibru.html"
+      }
+    ]
+  },
+  {
+    "id": "lumina-umbre",
+    "moduleId": "proiectare-3d",
+    "title": "Lumina și umbrele",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Ajustezi parametrii.",
+      "Observi și calculezi.",
+      "Verifici obiectivul."
+    ],
+    "creativePrompt": "Provocare: explică și îmbunătățește soluția.",
+    "aliases": [],
+    "resources": [
+      {
+        "label": "Lumina și umbrele",
+        "url": "/resources/lumina-umbre.html"
+      }
+    ]
+  },
+  {
+    "id": "corpuri-geometrice",
+    "moduleId": "proiectare-3d",
+    "title": "Atelierul corpurilor",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Ajustezi parametrii.",
+      "Observi și calculezi.",
+      "Verifici obiectivul."
+    ],
+    "creativePrompt": "Provocare: explică și îmbunătățește soluția.",
+    "aliases": [],
+    "resources": [
+      {
+        "label": "Atelierul corpurilor",
+        "url": "/resources/corpuri-geometrice.html"
+      }
+    ]
+  },
+  {
+    "id": "masina-transformari",
+    "moduleId": "proiectare-3d",
+    "title": "Mașina de transformări",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Alegi o formă 2D.",
+      "Aplici transformări.",
+      "Obții un volum 3D."
+    ],
+    "creativePrompt": "Provocare: creează 2 obiecte din aceeași formă.",
+    "aliases": [],
+    "resources": [
+      {
+        "label": "Mașina de transformări",
+        "url": "/resources/masina-transformari.html"
       }
     ]
   },
@@ -243,19 +494,24 @@
     "id": "robot-origami-3d",
     "moduleId": "proiectare-3d",
     "title": "Robot Origami 3D",
-    "durationMinutes": 60,
-    "ageRange": "7 ani",
-    "gradeLevel": "I",
-    "stepsShort": [
-      "Pornește de la o formă plană (2D) și urmează pașii de pliere.",
-      "Privește cum se ridică modelul în volum 3D.",
-      "Personalizează robotul origami cu detalii proprii."
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
     ],
-    "creativePrompt": "Imaginează-ți că robotul tău origami prinde viață. Ce ar putea face și unde ar călători?",
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Citește provocarea pentru vârsta ta.",
+      "Construiește și testează soluția.",
+      "Explică rezultatul și salvează."
+    ],
+    "creativePrompt": "Explică ce ai schimbat și ce ai observat.",
+    "aliases": [],
     "resources": [
       {
-        "label": "Atelierul Origami 3D",
-        "url": "/resources/curand.html"
+        "label": "Robot Origami 3D",
+        "url": "/resources/robot-origami-3d.html"
       }
     ]
   },
@@ -263,62 +519,202 @@
     "id": "harta-spatiului-3d",
     "moduleId": "proiectare-3d",
     "title": "Harta Spațiului 3D",
-    "durationMinutes": 60,
-    "ageRange": "7 ani",
-    "gradeLevel": "I",
-    "stepsShort": [
-      "Explorează o hartă cu două niveluri (sol și platformă suspendată).",
-      "Planifică un traseu care folosește atât mișcarea pe sol, cât și urcarea pe axa Z.",
-      "Compară un traseu mai scurt cu unul mai lung și explică diferențele."
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
     ],
-    "creativePrompt": "Desenează o hartă a unei stații spațiale cu cel puțin două niveluri. Cum ar ajunge ROBO-CIP dintr-un punct în altul?",
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Citește provocarea pentru vârsta ta.",
+      "Construiește și testează soluția.",
+      "Explică rezultatul și salvează."
+    ],
+    "creativePrompt": "Explică ce ai schimbat și ce ai observat.",
+    "aliases": [],
     "resources": [
       {
-        "label": "Navigatorul Spațial",
-        "url": "/resources/curand.html"
+        "label": "Harta Spațiului 3D",
+        "url": "/resources/harta-spatiului-3d.html"
+      }
+    ]
+  },
+  {
+    "id": "laborator-ritmuri",
+    "moduleId": "programare-vizuala",
+    "title": "Laborator ritmuri",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Alegi un pattern.",
+      "Rulezi secvența.",
+      "Compari 2 tipare."
+    ],
+    "creativePrompt": "Provocare: creează un ritm care exprimă o emoție.",
+    "aliases": [],
+    "resources": [
+      {
+        "label": "Laborator ritmuri",
+        "url": "/resources/laborator-ritmuri.html"
+      }
+    ]
+  },
+  {
+    "id": "constructor-povesti",
+    "moduleId": "programare-vizuala",
+    "title": "Constructor povești",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Alegi personaje.",
+      "Setezi scene.",
+      "Generezi structură."
+    ],
+    "creativePrompt": "",
+    "aliases": [
+      "povestea-algoritmului"
+    ],
+    "resources": [
+      {
+        "label": "Constructor povești",
+        "url": "/resources/constructor-povesti.html"
+      }
+    ]
+  },
+  {
+    "id": "semafor-sonor",
+    "moduleId": "programare-vizuala",
+    "title": "Semaforul sonor",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Modifici valorile.",
+      "Observi și calculezi.",
+      "Construiești un mesaj STEAM."
+    ],
+    "creativePrompt": "Provocare: explică regula și rezultatul colegilor.",
+    "aliases": [],
+    "resources": [
+      {
+        "label": "Semaforul sonor",
+        "url": "/resources/semafor-sonor.html"
+      }
+    ]
+  },
+  {
+    "id": "alerta-meteo-steam",
+    "moduleId": "programare-vizuala",
+    "title": "Alerta meteo",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Modifici valorile.",
+      "Observi și calculezi.",
+      "Construiești un mesaj STEAM."
+    ],
+    "creativePrompt": "Provocare: explică regula și rezultatul colegilor.",
+    "aliases": [],
+    "resources": [
+      {
+        "label": "Alerta meteo",
+        "url": "/resources/alerta-meteo-steam.html"
+      }
+    ]
+  },
+  {
+    "id": "economisim-apa",
+    "moduleId": "programare-vizuala",
+    "title": "Economisim apa",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Modifici valorile.",
+      "Observi și calculezi.",
+      "Construiești un mesaj STEAM."
+    ],
+    "creativePrompt": "Provocare: explică regula și rezultatul colegilor.",
+    "aliases": [],
+    "resources": [
+      {
+        "label": "Economisim apa",
+        "url": "/resources/economisim-apa.html"
+      }
+    ]
+  },
+  {
+    "id": "scratchjr-steam",
+    "moduleId": "programare-vizuala",
+    "title": "Scratch online – Animații STEAM",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Urmezi un algoritm ilustrat.",
+      "Testezi pașii în ROBO-CIP.",
+      "Recreezi animația în Scratch online."
+    ],
+    "creativePrompt": "Provocare: o poveste animată despre siguranță, vreme sau economisirea apei.",
+    "aliases": [],
+    "resources": [
+      {
+        "label": "Scratch online – Animații STEAM",
+        "url": "/resources/scratchjr-steam.html"
       }
     ]
   },
   {
     "id": "orchestra-inteligenta",
     "moduleId": "programare-vizuala",
-    "title": "Orchestra Inteligentă — sunete și tipare",
-    "durationMinutes": 45,
-    "ageRange": "7 ani",
-    "gradeLevel": "I",
-    "stepsShort": [
-      "Ascultă sunete clare (tobă, clopoțel, pași, voce) și antrenează robotul.",
-      "Testează robotul cu sunete mixte și decide dacă răspunsul e corect, aproape corect sau greșit.",
-      "Compune un mic tipar sonor propriu și vezi cum încearcă robotul să îl clasifice."
+    "title": "Orchestra Inteligentă",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
     ],
-    "creativePrompt": "Compune o „semnătură sonoră” pentru ROBO-CIP (o mică bucată de ritm). Descrie cu cuvinte cum sună.",
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Citește provocarea pentru vârsta ta.",
+      "Construiește și testează soluția.",
+      "Explică rezultatul și salvează."
+    ],
+    "creativePrompt": "Explică ce ai schimbat și ce ai observat.",
+    "aliases": [],
     "resources": [
       {
-        "label": "Studioul de Sunete",
-        "url": "/resources/curand.html"
-      }
-    ]
-  },
-  {
-    "id": "masina-transformari",
-    "moduleId": "algoritmi-lingvistici",
-    "title": "Mașina de Transformări",
-    "durationMinutes": 45,
-    "ageRange": "7 ani",
-    "gradeLevel": "I",
-    "stepsShort": [
-      "Alege câteva cuvinte și pune-le în intrarea mașinii.",
-      "Aplică o regulă de transformare (ex.: singular → plural, diminutiv, adaugă „ne-”).",
-      "Compară cuvintele de ieșire și explică de ce s-au schimbat așa."
-    ],
-    "creativePrompt": "Gândește-te la un cuvânt la care regula nu funcționează bine. Cum ai explica robotului de ce este o excepție?",
-    "resources": [
-      {
-        "label": "Mașina de Transformări",
-        "url": "/resources/masina-transformari.html"
+        "label": "Orchestra Inteligentă",
+        "url": "/resources/orchestra-inteligenta.html"
       }
     ]
   }
 ]
-
-

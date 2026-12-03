@@ -16,7 +16,7 @@ button:focus-visible,textarea:focus-visible{outline:3px solid orange;outline-off
 .keyboard .key{min-width:42px;min-height:44px;border:1px solid #8fbfe1;background:white;color:#164f7c;border-radius:10px;font-size:21px;font-weight:700;cursor:pointer}
 .keyboard .key:hover{background:#e3f2ff}.keyboard .row{margin:9px 0}
 .assist{background:#e8f4fa;border-left:4px solid #2984bd;padding:10px 12px;border-radius:9px;line-height:1.6}
-</style></head><body><main>
+</style><script src="/activity-catalog.js"></script><script src="/activity-store.js"></script><script src="/activity-core.js"></script></head><body><main>
 <section class="panel"><h1>💬 Clinica de mesaje</h1><p class="muted">Repară mesajele lui ROBO-CIP: corect, clar și respectuos.</p><div class="row" id="ages">
 <button class="age" data-age="7-8" aria-pressed="false">7–8 ani · Descopăr</button>
 <button class="age" data-age="8-9" aria-pressed="false">8–9 ani · Construiesc</button>
@@ -70,6 +70,8 @@ $("verify").onclick=()=>{if(selected<0){feedback("Selectează mai întâi o vari
 $("next").onclick=()=>{if(complete&&idx<LEVELS[age].tasks.length-1){idx++;load()}};
 $("save").onclick=()=>{if(!$("answer").value.trim()){$("saved").textContent="Scrie mai întâi mesajul tău.";return}if(!["spelling","clarity","kindness"].every(id=>$(id).checked)){$("saved").textContent="Bifează cele trei verificări înainte de salvare.";return}try{localStorage.setItem("roboCip:clinica:"+age,$("answer").value);$("saved").textContent="Mesajul a fost salvat în acest browser."}catch(e){$("saved").textContent="Salvarea nu este disponibilă. Copiază mesajul."}};
 document.querySelectorAll("[data-age]").forEach(b=>b.onclick=()=>selectAge(b.dataset.age));let stored=null;try{stored=localStorage.getItem("roboCip:ageTrack")}catch(e){}const requested=new URLSearchParams(location.search).get("age");selectAge(LEVELS[requested]?requested:stored);
+
+InventopiaActivity.register({capture:()=>({idx,selected}),step:()=>idx,restore:s=>{if(!Number.isInteger(s.idx)||s.idx<0||s.idx>=LEVELS[age].tasks.length)return;idx=s.idx;load();if(Number.isInteger(s.selected)&&s.selected>=0&&s.selected<LEVELS[age].tasks[idx].options.length)$('choices').children[s.selected]?.click();},check:b=>b.id==='verify'?{ok:selected===LEVELS[age].tasks[idx].correct,step:idx,total:LEVELS[age].tasks.length}:null});
 })();
 </script><script>
 (function(){

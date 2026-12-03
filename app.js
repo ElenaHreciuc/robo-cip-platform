@@ -6,13 +6,14 @@ const app = express();
 const database = require("./db");
 if(process.env.DATABASE_URL){database.initialize().catch(err=>console.error("[db] Initial schema setup failed:",err.message));}
 const ROOT = __dirname;
+const activityCatalog = require("./activity-catalog");
 const PORT = process.env.PORT || 3000;
 app.set("trust proxy",1);
 app.disable("x-powered-by");
 app.use(express.json({limit:"64kb"}));
 app.use(express.urlencoded({extended:false,limit:"8kb"}));
 app.use("/cont",require("./accounts"));
-const TEACHER_FILES=new Set(["teacher-notes.html","teacher-dashboard.html","teacher-guide.html","menu-robo.html"]);
+const TEACHER_FILES=new Set(["teacher-notes.html","teacher-dashboard.html","teacher-guide.html","menu-robo.html","shadow-observer.html","lesson-checklist.html","lesson-feedback.html","first-lesson-flow.html","learning-profile.html","module-report.html","module-synthesis.html","analytics.html","project-generator.html"]);
 const COOKIE="robo_teacher_session";
 const SESSION_SECONDS=8*60*60;
 const attempts=new Map();
@@ -42,7 +43,7 @@ const staticAliases={
 };
 for(const [url,file] of Object.entries(staticAliases))app.get(url,(_,res)=>res.sendFile(path.join(ROOT,file)));
 app.get("/assets/img/:file",(req,res)=>{if(!/^[\w-]+\.(png|jpg|jpeg|webp|gif)$/i.test(req.params.file))return res.sendStatus(404);res.sendFile(path.join(ROOT,req.params.file))});
-app.get("/api/learner/missions",(req,res)=>{try{const missions=JSON.parse(fs.readFileSync(path.join(ROOT,"missions.json"),"utf8"));res.json(req.query.moduleId?missions.filter(m=>m.moduleId===req.query.moduleId):missions)}catch(err){console.error(err);res.status(500).json({error:"Nu pot încărca misiunile"})}});
+app.get("/api/learner/missions",(req,res)=>{const all=activityCatalog.missions();if(req.query.missionId){const item=activityCatalog.resolve(req.query.missionId,req.query.moduleId);return item?res.json(all.find(m=>m.id===item.missionId)):res.status(404).json({error:"Misiune necunoscută"})}res.json(req.query.moduleId?all.filter(m=>m.moduleId===req.query.moduleId):all)});
 app.get("/favicon.ico",(_,res)=>res.sendFile(path.join(ROOT,"robo_hero.png")));
 app.get("/portfolio.html",(_,res)=>res.redirect(302,"/portofolio.html"));
 
@@ -61,6 +62,6 @@ if(["app.js","learnerController.js","learnerRoutes.js"].includes(name))return re
 if(TEACHER_FILES.has(name))return teacherGuard(req,res,()=>res.sendFile(path.join(ROOT,name)));
 res.sendFile(path.join(ROOT,name),err=>{if(err&&!res.headersSent)next()})
 });
-app.get("/resources/:name",(req,res)=>{const file=req.params.name;if(!/^[a-z0-9_-]+\.(html|js|css)$/i.test(file))return res.sendStatus(404);if(TEACHER_FILES.has(file))return teacherGuard(req,res,()=>res.sendFile(path.join(ROOT,file)));res.sendFile(path.join(ROOT,file))});
+app.get("/resources/:name",(req,res)=>{const file=req.params.name;if(!/^[a-z0-9_-]+\.(html|js|css)$/i.test(file))return res.sendStatus(404);if(TEACHER_FILES.has(file))return teacherGuard(req,res,()=>res.sendFile(path.join(ROOT,file)));const slug=file.replace(/\.html$/,"");const item=activityCatalog.resolve(slug==="curand"?req.query.missionId:slug,req.query.moduleId);if(item&&item.pageHref!=="/resources/"+file)return res.redirect(302,activityCatalog.link(item,req.query.age));if(file==="curand.html")return res.redirect(302,"/activitati.html");res.sendFile(path.join(ROOT,file))});
 app.get("/module",(_,res)=>res.sendFile(path.join(ROOT,"learner.html")));
 app.listen(PORT,"0.0.0.0",()=>console.log("ROBO-CIP running on "+PORT));
