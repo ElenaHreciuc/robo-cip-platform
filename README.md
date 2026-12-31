@@ -38,3 +38,5 @@ Modelele științifice sunt educaționale și simplificate. Imaginile de hartă,
 ## Ateliere creative cu sunete
 
 Modulul Sunete și Animații include 15 activități, dintre care opt ateliere creative noi. Descrierea produselor, progresia pe vârste și modelul comun pentru melodie/partitură sunt în [docs/ATELIERE_SUNETE.md](docs/ATELIERE_SUNETE.md).
+
+Actualizarea activităților inițiale adaugă simulări sonore, editor de două cadre, povești cu ramificații, distincția model–proiect Scratch și exemple sonore noi pentru clasificare. Accesul rapid afișează separat cele șapte ateliere creative. Validare: 219 teste trecute; detalii în [docs/VALIDARE.md](docs/VALIDARE.md).

@@ -38,3 +38,24 @@ S-a corectat și verificarea semaforului pentru 7–8 ani: timpul ales trebuie s
 ## Validare
 
 `npm test` include pornirea tuturor celor 108 combinații misiune–vârstă, restaurare, export/import, cerințe corecte și incorecte, izolare între vârste, partitură și evenimente audio comune, MusicXML, antet și durată PCM/WAV, editarea notelor, protejarea textelor și rutele HTTP. Testele DOM nu certifică sunetul sau accesibilitatea pe dispozitive fizice Android/iOS.
+
+
+## Corecțiile activităților inițiale
+
+| Activitate | Modificarea integrată |
+| --- | --- |
+| Laborator ritmuri | Înălțime identică Do în modul ghidat; timbru și înălțime controlate explicit în creația liberă. Sunetul nu se mai schimbă automat după poziție. Duratele sonore nu depășesc pasul ritmic. Expresivitatea nu este evaluată automat. |
+| Constructor povești | Text, efect, durată și moment sonor pentru fiecare scenă; decizie IF/ELSE cu două continuări efectiv redate și testate. Numărul scenelor nu este prezentat drept verificare a coerenței. |
+| Semaforul sonor | Două faze cu lumini, deplasarea pietonului și semnale sonore la aceleași momente. Un timp insuficient blochează pornirea traversării în simulare. Editor de două cadre cu texte și efecte. |
+| Alerta meteo | Precipitații pe 24 h; reprezentare vizuală și sonificare a unei variabile alese. Densitatea picăturilor sau intensitatea zgomotului este un cod didactic. Editor pentru buletin animat în două cadre. |
+| Economisim apa | Comparație cu robinetul deschis, la debit inițial constant, și oprirea sunetului după închidere. L/zi și L pentru intervalul ales. La 9–10 ani, problema indică debitul de 6 L/min, evitând recompensarea creșterii debitului. Editor de mesaj animat. |
+| Scratch online | Repetiții și instrucțiuni coerente pentru 2/3/4 deplasări; modelul inițial nu este rezolvat. Separare între verificarea modelului și confirmarea proiectului realizat în Scratch. Bula „spune” este text vizibil, nu voce. Linkul proiectului este opțional. |
+| Orchestra Inteligentă | Tobă, clopoțel și pași cu sinteze distincte; pașii au impulsuri repetate. Probele diferă de exemplele de antrenare. Vocea indisponibilă nu este înlocuită cu un ton etichetat drept voce. Modelul folosește caracteristici didactice prestabilite și nu pretinde analiza înregistrărilor. |
+
+Pagina modulului afișează separat accesul rapid la cele șapte ateliere creative, apoi activitatea Povestea ta – Melodia mea, împreună cu un selector de vârstă. Catalogul complet păstrează toate cele 15 activități.
+
+În cele trei activități STEAM, butonul „Verifică datele” verifică numai modelul numeric. Produsul complet necesită predicție, două texte și o alegere sonoră și este marcat pentru revizuire umană. În constructorul de povești și în Scratch se păstrează aceeași distincție între structură și calitatea produsului.
+
+Modelele și notițele mai vechi sunt păstrate. O verificare numerică anterioară nu certifică automat produsul creativ nou: după redeschidere, elevul poate continua cu textele și sunetele lipsă. Controalele care reprezintă un model sunt restaurate din acel model, astfel încât previzualizarea altui cadru să nu invalideze o poveste completată.
+
+`test/sound-originals.test.cjs` adaugă 17 verificări pentru accesul la ateliere, izolarea înălțimii în ritm, faze și semnale sincronizate, oprire, sonificare, consum evitat, ramificații efective, proiect Scratch revizuit uman, probe sonore distincte, voce indisponibilă și compatibilitatea datelor vechi.

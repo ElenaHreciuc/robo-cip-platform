@@ -353,13 +353,13 @@ const modules={
       {
         "missionId": "laborator-ritmuri",
         "pill": "Laborator ritmuri",
-        "miniLabel": "Tipare · secvențe",
+        "miniLabel": "Ritm · înălțime · creație",
         "image": "/assets/img/robo_programare.png",
-        "tagline": "Construiești tipare de ritm și înțelegi repetițiile.",
+        "tagline": "Compari ritmuri la aceeași înălțime, apoi creezi variante libere.",
         "bullets": [
-          "Alegi un pattern.",
-          "Rulezi secvența.",
-          "Compari 2 tipare."
+          "Alegi misiune ghidată sau creație liberă.",
+          "Construiești și asculți ritmurile A și B.",
+          "Explici ce ai modificat."
         ],
         "creative": "Provocare: creează un ritm care exprimă o emoție.",
         "pageHref": "/resources/laborator-ritmuri.html",
@@ -368,13 +368,13 @@ const modules={
       {
         "missionId": "constructor-povesti",
         "pill": "Constructor povești",
-        "miniLabel": "Narațiune · structură",
+        "miniLabel": "Scene · sunete · decizii",
         "image": "/assets/img/robo_programare.png",
-        "tagline": "Construiești o poveste (scene/secvențe) – util pentru animații.",
+        "tagline": "Construiești scene cu efecte sincronizate și două continuări ale poveștii.",
         "bullets": [
-          "Alegi personaje.",
-          "Setezi scene.",
-          "Generezi structură."
+          "Alegi scenele și sunetele.",
+          "Potrivești momentele și duratele.",
+          "La 9–10 ani testezi două ramuri."
         ],
         "creative": "",
         "pageHref": "/resources/constructor-povesti.html",
@@ -383,13 +383,13 @@ const modules={
       {
         "missionId": "semafor-sonor",
         "pill": "Semaforul sonor",
-        "miniLabel": "Siguranță · algoritmi",
+        "miniLabel": "Sunet · faze · algoritmi",
         "image": "/assets/img/robo_programare.png",
-        "tagline": "Programezi timpii unui semafor într-o situație de educație rutieră.",
+        "tagline": "Rulezi un semafor didactic cu faze și semnale sonore, apoi creezi un mesaj animat.",
         "bullets": [
-          "Modifici valorile.",
-          "Observi și calculezi.",
-          "Construiești un mesaj STEAM."
+          "Reglezi timpii în simulare.",
+          "Observi schimbarea fazelor.",
+          "Editezi și redai două cadre."
         ],
         "creative": "Provocare: explică regula și rezultatul colegilor.",
         "pageHref": "/resources/semafor-sonor.html",
@@ -398,13 +398,13 @@ const modules={
       {
         "missionId": "alerta-meteo-steam",
         "pill": "Alerta meteo",
-        "miniLabel": "Științe · date",
+        "miniLabel": "Date · sunete · animație",
         "image": "/assets/img/robo_programare.png",
-        "tagline": "Analizezi temperatura, ploaia și vântul într-o stație meteo virtuală.",
+        "tagline": "Transformi precipitațiile sau vântul în sunete și construiești un buletin animat.",
         "bullets": [
-          "Modifici valorile.",
-          "Observi și calculezi.",
-          "Construiești un mesaj STEAM."
+          "Formulezi o predicție.",
+          "Compari datele și sunetele.",
+          "Creezi un mesaj în două cadre."
         ],
         "creative": "Provocare: explică regula și rezultatul colegilor.",
         "pageHref": "/resources/alerta-meteo-steam.html",
@@ -413,13 +413,13 @@ const modules={
       {
         "missionId": "economisim-apa",
         "pill": "Economisim apa",
-        "miniLabel": "Mediu · matematică",
+        "miniLabel": "Consum evitat · sunet · mesaj",
         "image": "/assets/img/robo_programare.png",
-        "tagline": "Calculezi apa economisită și creezi un mesaj pentru comunitate.",
+        "tagline": "Compari robinetul deschis cu robinetul închis și comunici consumul evitat.",
         "bullets": [
-          "Modifici valorile.",
-          "Observi și calculezi.",
-          "Construiești un mesaj STEAM."
+          "Calculezi la un debit constant.",
+          "Asculți diferența dintre cele două situații.",
+          "Creezi un mesaj animat propriu."
         ],
         "creative": "Provocare: explică regula și rezultatul colegilor.",
         "pageHref": "/resources/economisim-apa.html",
@@ -428,13 +428,13 @@ const modules={
       {
         "missionId": "scratchjr-steam",
         "pill": "Scratch online – Animații STEAM",
-        "miniLabel": "Blocuri · animație · viața reală",
+        "miniLabel": "Model local · proiect Scratch",
         "image": "/assets/img/robo_programare.png",
-        "tagline": "Construiești animații în Scratch online, fără instalare, urmând algoritmi-model.",
+        "tagline": "Testezi un model pregătitor, apoi construiești și explici proiectul în Scratch.",
         "bullets": [
-          "Urmezi un algoritm ilustrat.",
-          "Testezi pașii în ROBO-CIP.",
-          "Recreezi animația în Scratch online."
+          "Repari numărul de repetiții.",
+          "Recreezi programul în Scratch.",
+          "Prezinți produsul pentru revizuire."
         ],
         "creative": "Provocare: o poveste animată despre siguranță, vreme sau economisirea apei.",
         "pageHref": "/resources/scratchjr-steam.html",
@@ -443,13 +443,13 @@ const modules={
       {
         "missionId": "orchestra-inteligenta",
         "pill": "Orchestra Inteligentă",
-        "miniLabel": "Sunete · clasificare",
+        "miniLabel": "Sunete · exemple noi · clasificare",
         "image": "/assets/img/robo_programare.png",
-        "tagline": "Etichetează exemple sonore și testează un model simplificat.",
+        "tagline": "Etichetezi exemple sonore și testezi alte exemple într-un model didactic.",
         "bullets": [
-          "Citește provocarea pentru vârsta ta.",
-          "Construiește și testează soluția.",
-          "Explică rezultatul și salvează."
+          "Asculți surse sonore distincte.",
+          "Antrenezi și compari etichetele.",
+          "Testezi exemple nefolosite la antrenare."
         ],
         "creative": "Explică ce ai schimbat și ce ai observat.",
         "pageHref": "/resources/orchestra-inteligenta.html",

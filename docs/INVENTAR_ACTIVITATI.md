@@ -1,96 +1,71 @@
 # Inventarul activităților INVENTOPIA
 
-Revizie: 3 decembrie 2026. Catalogul unic conține 28 de misiuni și 5 ateliere, cu 15 provocări creative. Toate misiunile au variante pentru 7–8, 8–9 și 9–10 ani.
+Revizie: 31 decembrie 2026. Catalogul unic conține 36 misiuni și 5 ateliere generale, cu 15 provocări deschise. Modulul Sunete și Animații are 15 activități: șapte inițiale îmbunătățite, șapte ateliere creative și Povestea ta – Melodia mea. Toate misiunile au variante pentru 7–8, 8–9 și 9–10 ani.
 
 ## Algoritmi lingvistici și emoții
 
-| Misiune | URL | Rezultat |
+| Activitate | Adresă pentru 7–8 ani | Ce face elevul |
 |---|---|---|
-| Parser de propoziții | `/resources/parser-propozitii.html?moduleId=algoritmi-lingvistici&missionId=parser-propozitii&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Etichetează lumea | `/resources/eticheteaza-lumea.html?moduleId=algoritmi-lingvistici&missionId=eticheteaza-lumea&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Clinica de mesaje | `/resources/clinica-mesaje.html?moduleId=algoritmi-lingvistici&missionId=clinica-mesaje&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Laborator emoții | `/resources/laborator-emotii.html?moduleId=algoritmi-lingvistici&missionId=laborator-emotii&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Jurnal de reflecție | `/resources/reflection-talk.html?moduleId=algoritmi-lingvistici&missionId=reflection-talk&age=7-8` | Răspuns deschis, completare și autoevaluare; revizuire de către profesor. |
-| Mașina cuvintelor | `/resources/transformari-cuvinte.html?moduleId=algoritmi-lingvistici&missionId=transformari-cuvinte&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
+| Parser de propoziții | `/resources/parser-propozitii.html?moduleId=algoritmi-lingvistici&missionId=parser-propozitii&age=7-8` | Împarți propoziții pe părți și verifici dacă sensul rămâne clar. |
+| Etichetează lumea | `/resources/eticheteaza-lumea.html?moduleId=algoritmi-lingvistici&missionId=eticheteaza-lumea&age=7-8` | Înveți un „model” simplu să grupeze obiecte după criterii. |
+| Clinica de mesaje | `/resources/clinica-mesaje.html?moduleId=algoritmi-lingvistici&missionId=clinica-mesaje&age=7-8` | Rescrii mesaje astfel încât să fie clare, respectuoase și utile. |
+| Laborator emoții | `/resources/laborator-emotii.html?moduleId=algoritmi-lingvistici&missionId=laborator-emotii&age=7-8` | Explorezi cum se schimbă emoția în funcție de context și cuvinte. |
+| Jurnal de reflecție | `/resources/reflection-talk.html?moduleId=algoritmi-lingvistici&missionId=reflection-talk&age=7-8` | Reflectezi asupra a ce ai învățat și cum ai explica altcuiva. |
+| Mașina cuvintelor | `/resources/transformari-cuvinte.html?moduleId=algoritmi-lingvistici&missionId=transformari-cuvinte&age=7-8` | Transformă cuvinte și repară o regulă care nu funcționează mereu. |
 
 ## Hărți și Sateliți
 
-| Misiune | URL | Rezultat |
+| Activitate | Adresă pentru 7–8 ani | Ce face elevul |
 |---|---|---|
-| Harta Grid 5×5 | `/resources/harta-grid.html?moduleId=cartografie-digitala&missionId=harta-grid&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Sateliți și Pământul | `/resources/sateliti-pamant.html?moduleId=cartografie-digitala&missionId=sateliti-pamant&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Vremea și observațiile | `/resources/jurnal-meteo.html?moduleId=cartografie-digitala&missionId=jurnal-meteo&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Reciclare și materiale | `/resources/reciclare-materiale.html?moduleId=cartografie-digitala&missionId=reciclare-materiale&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Ecosisteme și biodiversitate | `/resources/ecosisteme.html?moduleId=cartografie-digitala&missionId=ecosisteme&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Misiunea Satelitului | `/resources/misiunea-satelitului.html?moduleId=cartografie-digitala&missionId=misiunea-satelitului&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Grădinarul Digital | `/resources/gradinarul-digital.html?moduleId=cartografie-digitala&missionId=gradinarul-digital&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
+| Harta Grid 5×5 | `/resources/harta-grid.html?moduleId=cartografie-digitala&missionId=harta-grid&age=7-8` | Ajută robotul să ajungă la țintă, pas cu pas. |
+| Sateliți și Pământul | `/resources/sateliti-pamant.html?moduleId=cartografie-digitala&missionId=sateliti-pamant&age=7-8` | Privește orașul Suceava de sus și descoperă locuri cunoscute. |
+| Vremea și observațiile | `/resources/jurnal-meteo.html?moduleId=cartografie-digitala&missionId=jurnal-meteo&age=7-8` | Privește norii și spune cum este vremea. |
+| Reciclare și materiale | `/resources/reciclare-materiale.html?moduleId=cartografie-digitala&missionId=reciclare-materiale&age=7-8` | Alege materialul și sortează corect deșeurile. |
+| Ecosisteme și biodiversitate | `/resources/ecosisteme.html?moduleId=cartografie-digitala&missionId=ecosisteme&age=7-8` | Recunoaște pădurile și câmpurile din imagini. |
+| Misiunea Satelitului | `/resources/misiunea-satelitului.html?moduleId=cartografie-digitala&missionId=misiunea-satelitului&age=7-8` | Condu robotul la platformă și pregătește baza satelitului. |
+| Grădinarul Digital | `/resources/gradinarul-digital.html?moduleId=cartografie-digitala&missionId=gradinarul-digital&age=7-8` | Compară frunze și testează limitele clasificării după aspect. |
 
 ## Orașe și Poduri 3D
 
-| Misiune | URL | Rezultat |
+| Activitate | Adresă pentru 7–8 ani | Ce face elevul |
 |---|---|---|
-| Constructor 3D | `/resources/constructor-3d.html?moduleId=proiectare-3d&missionId=constructor-3d&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Podul Inteligent | `/resources/pod-inteligent.html?moduleId=proiectare-3d&missionId=pod-inteligent&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Pârghii și echilibru | `/resources/parghii-echilibru.html?moduleId=proiectare-3d&missionId=parghii-echilibru&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Lumina și umbrele | `/resources/lumina-umbre.html?moduleId=proiectare-3d&missionId=lumina-umbre&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Atelierul corpurilor | `/resources/corpuri-geometrice.html?moduleId=proiectare-3d&missionId=corpuri-geometrice&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Mașina de transformări | `/resources/masina-transformari.html?moduleId=proiectare-3d&missionId=masina-transformari&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Robot Origami 3D | `/resources/robot-origami-3d.html?moduleId=proiectare-3d&missionId=robot-origami-3d&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Harta Spațiului 3D | `/resources/harta-spatiului-3d.html?moduleId=proiectare-3d&missionId=harta-spatiului-3d&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
+| Constructor 3D | `/resources/constructor-3d.html?moduleId=proiectare-3d&missionId=constructor-3d&age=7-8` | Construiești un oraș 3D pe niveluri și explici alegerile. |
+| Podul Inteligent | `/resources/pod-inteligent.html?moduleId=proiectare-3d&missionId=pod-inteligent&age=7-8` | Proiectezi un pod, reglezi susținerile și compari solicitări într-un model educațional. |
+| Pârghii și echilibru | `/resources/parghii-echilibru.html?moduleId=proiectare-3d&missionId=parghii-echilibru&age=7-8` | Experimentezi cu forțe, brațe și echilibru folosind un model de pârghie. |
+| Lumina și umbrele | `/resources/lumina-umbre.html?moduleId=proiectare-3d&missionId=lumina-umbre&age=7-8` | Modifici sursa și obiectul, apoi estimezi matematic lungimea umbrei. |
+| Atelierul corpurilor | `/resources/corpuri-geometrice.html?moduleId=proiectare-3d&missionId=corpuri-geometrice&age=7-8` | Construiești corpuri geometrice și calculezi volumul și aria totală. |
+| Mașina de transformări | `/resources/masina-transformari.html?moduleId=proiectare-3d&missionId=masina-transformari&age=7-8` | Transformi forme și înțelegi cum apar volumele. |
+| Robot Origami 3D | `/resources/robot-origami-3d.html?moduleId=proiectare-3d&missionId=robot-origami-3d&age=7-8` | Explorează plierea unei rețele de cub pentru capul unui robot. |
+| Harta Spațiului 3D | `/resources/harta-spatiului-3d.html?moduleId=proiectare-3d&missionId=harta-spatiului-3d&age=7-8` | Programează deplasări pe două niveluri și compară rutele. |
 
 ## Sunete și Animații
 
-| Misiune | URL | Rezultat |
+| Activitate | Adresă pentru 7–8 ani | Ce face elevul |
 |---|---|---|
-| Laborator ritmuri | `/resources/laborator-ritmuri.html?moduleId=programare-vizuala&missionId=laborator-ritmuri&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Constructor povești | `/resources/constructor-povesti.html?moduleId=programare-vizuala&missionId=constructor-povesti&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Semaforul sonor | `/resources/semafor-sonor.html?moduleId=programare-vizuala&missionId=semafor-sonor&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Alerta meteo | `/resources/alerta-meteo-steam.html?moduleId=programare-vizuala&missionId=alerta-meteo-steam&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Economisim apa | `/resources/economisim-apa.html?moduleId=programare-vizuala&missionId=economisim-apa&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Scratch online – Animații STEAM | `/resources/scratchjr-steam.html?moduleId=programare-vizuala&missionId=scratchjr-steam&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
-| Orchestra Inteligentă | `/resources/orchestra-inteligenta.html?moduleId=programare-vizuala&missionId=orchestra-inteligenta&age=7-8` | Model interactiv, verificare a cerințelor, variantă în lucru și export. |
+| Laborator ritmuri | `/resources/laborator-ritmuri.html?moduleId=programare-vizuala&missionId=laborator-ritmuri&age=7-8` | Compari ritmuri la aceeași înălțime, apoi creezi variante libere. |
+| Constructor povești | `/resources/constructor-povesti.html?moduleId=programare-vizuala&missionId=constructor-povesti&age=7-8` | Construiești scene cu efecte sincronizate și două continuări ale poveștii. |
+| Semaforul sonor | `/resources/semafor-sonor.html?moduleId=programare-vizuala&missionId=semafor-sonor&age=7-8` | Rulezi un semafor didactic cu faze și semnale sonore, apoi creezi un mesaj animat. |
+| Alerta meteo | `/resources/alerta-meteo-steam.html?moduleId=programare-vizuala&missionId=alerta-meteo-steam&age=7-8` | Transformi precipitațiile sau vântul în sunete și construiești un buletin animat. |
+| Economisim apa | `/resources/economisim-apa.html?moduleId=programare-vizuala&missionId=economisim-apa&age=7-8` | Compari robinetul deschis cu robinetul închis și comunici consumul evitat. |
+| Scratch online – Animații STEAM | `/resources/scratchjr-steam.html?moduleId=programare-vizuala&missionId=scratchjr-steam&age=7-8` | Testezi un model pregătitor, apoi construiești și explici proiectul în Scratch. |
+| Orchestra Inteligentă | `/resources/orchestra-inteligenta.html?moduleId=programare-vizuala&missionId=orchestra-inteligenta&age=7-8` | Etichetezi exemple sonore și testezi alte exemple într-un model didactic. |
+| Studioul de efecte sonore | `/resources/studiou-efecte-sonore.html?moduleId=programare-vizuala&missionId=studiou-efecte-sonore&age=7-8` | Construiești o secvență din efecte sonore, obiecte și pauze. |
+| Povestea care se aude | `/resources/povestea-care-se-aude.html?moduleId=programare-vizuala&missionId=povestea-care-se-aude&age=7-8` | Regizezi scene și sincronizezi efectele sonore cu acțiunile. |
+| Desene care cântă | `/resources/desene-care-canta.html?moduleId=programare-vizuala&missionId=desene-care-canta&age=7-8` | Desenezi sunete și pauze într-o partitură grafică pe care o poți asculta. |
+| Depanează orchestra | `/resources/depaneaza-orchestra.html?moduleId=programare-vizuala&missionId=depaneaza-orchestra&age=7-8` | Găsești și repari lovituri sau pauze schimbate într-un ritm. |
+| Detectivul ecoului | `/resources/detectivul-ecoului.html?moduleId=programare-vizuala&missionId=detectivul-ecoului&age=7-8` | Explorezi ecoul și compari întârzierile aceluiași sunet. |
+| Harta sonoră a școlii | `/resources/harta-sonora.html?moduleId=programare-vizuala&missionId=harta-sonora&age=7-8` | Construiești hărți sonore pentru pauză și pentru timpul orei. |
+| Robotul cu reacții sonore | `/resources/robotul-cu-reactii-sonore.html?moduleId=programare-vizuala&missionId=robotul-cu-reactii-sonore&age=7-8` | Programezi sunete și mesaje pentru trei evenimente ale unui joc. |
+| Povestea ta – Melodia mea | `/resources/povestea-ta-melodia-mea.html?moduleId=programare-vizuala&missionId=povestea-ta-melodia-mea&age=7-8` | Scrii o poveste de 250 de cuvinte și creezi o melodie simplă cu partitură și explicații muzicale. |
 
-## Ateliere cu lucru deschis
+## Ateliere generale
 
-| Atelier | URL | Provocări |
-|---|---|---|
-| Călătoria lui ROBO-CIP | `/student-journey.html` | Trei etape: descoperire, investigație, prototip. |
-| Misiuni creative | `/creative-center.html` | Posterul viitorului, ROBO-CIP inventator, Orașul sunetelor. |
-| Explorare liberă | `/free-sandbox.html` | Umbre în mișcare, Turnul stabil, Consum responsabil. |
-| Hub interdisciplinar | `/interdisciplinar-hub.html` | Cartier sigur, Stație meteo creativă, Podul comunității. |
-| Povești interactive | `/story-engine.html` | Pădurea senzorilor, Misiunea râului, Muzeul viitorului. |
+- [Călătoria lui ROBO-CIP](/student-journey.html): Trei etape: descoperire, investigație, prototip.
+- [Misiuni creative](/creative-center.html): Posterul viitorului, ROBO-CIP inventator, Orașul sunetelor.
+- [Explorare liberă](/free-sandbox.html): Umbre în mișcare, Turnul stabil, Consum responsabil.
+- [Hub interdisciplinar](/interdisciplinar-hub.html): Cartier sigur, Stație meteo creativă, Podul comunității.
+- [Povești interactive](/story-engine.html): Pădurea senzorilor, Misiunea râului, Muzeul viitorului.
 
-## Aliasuri recuperate
+## Compatibilitate și salvare
 
-| Identificator istoric | Misiune funcțională |
-|---|---|
-| `copy-paste-logic` | Mașina cuvintelor |
-| `povestea-algoritmului` | Constructor povești |
-| `programatorul-de-gramatica` | Parser de propoziții |
-| `debugging-creativ` | Clinica de mesaje |
-| `robotul-care-recunoaste-emotii` | Laborator emoții |
-| `robot-navigator` | Harta Grid 5×5 |
-| `robotul-ecologist` | Reciclare și materiale |
-| `constructor-orase-3d` | Constructor 3D |
-| `podul-inteligent` | Podul Inteligent |
-| `masina-transformari` în modulul de limbaj | Mașina cuvintelor (`transformari-cuvinte`) |
-| `masina-transformari` în modulul 3D | Transformări geometrice 2D–3D, păstrate |
-
-Misiunea Satelitului, Grădinarul Digital, Robot Origami 3D, Harta Spațiului 3D și Orchestra Inteligentă sunt recuperate ca activități distincte. Mașina cuvintelor recuperează regulile lingvistice și excepțiile din catalogul vechi. API-ul nu mai livrează legături către `curand.html`; legăturile istorice fără identificator redirecționează către catalog.
-
-## Păstrarea și interpretarea rezultatelor
-
-- Modelele, răspunsurile și explicațiile se restaurează pe același dispozitiv; copiile complete se transferă prin portofoliu.
-- Modificarea unei soluții verificate o readuce în lucru. Navigarea la provocarea următoare păstrează rezultatele deja obținute.
-- Textele creative nu sunt notate automat. Bifarea etapelor în ateliere confirmă completarea declarată, nu corectitudinea conținutului.
-- Pentru 3D, progresul verifică obiectivele geometrice, nu siguranța unor construcții reale. Plierea rețelei de cub este explicată distinct de origami fără decupare.
-- Clasificatoarele de frunze și sunete folosesc exemple și trăsături explicite; acestea nu sunt recunoaștere liberă a imaginilor sau înregistrărilor. Frunzele nu sunt diagnosticate, iar informațiile insuficiente sunt o categorie acceptată.
-- Modelul 3D local, activitățile și salvarea funcționează fără servicii media. Hărțile reale, serviciile meteo, Scratch și modelul rotativ GeoGebra rămân resurse externe opționale.
-
-## Resurse pentru profesor
-
-Planificarea primei lecții, checklistul, feedbackul, generatorul de proiecte, profilul descriptiv, jurnalul de observație (`shadow-observer.html`), rapoartele, sinteza și indicatorii locali se accesează din spațiul profesorului, cu autentificarea existentă. Jurnalul de observație nu este introdus în catalogul elevului sau în backupul acestuia. Indicatorii disting deschiderea unei activități de rezultatele salvate și nu produc note sau evaluări de competență.
-
-## Validare
-
-Rulați `npm ci` și `npm test`. Testele pornesc toate combinațiile misiune–vârstă, refac modelele, verifică răspunsuri, erori de stocare și restaurare, aliasuri și protecția rutelor profesorului. Inspecția vizuală și testele din browser se consemnează separat la livrare.
+Adresele vechi sunt păstrate prin aliasurile catalogului. Lucrările se salvează local, separat pe activitate și vârstă, și pot fi transferate prin export/restaurare. Revizuirea produselor creative este distinctă de verificarea unui răspuns determinat. Corecturile și instrumentele sonore sunt descrise în [ATELIERE_SUNETE.md](ATELIERE_SUNETE.md).

@@ -83,7 +83,7 @@ test('audio unavailable gives actionable feedback and leaves the editors usable'
   const p=storyPage();p.click('play');await tick();assert.match(p.document.getElementById('feedback').textContent,/browser.*audio/);p.input('tempo',95);assert.equal(record(p).model.tempo,95);assert.deepEqual(p.errors,[]);
 });
 test('the youngest traffic-light model never verifies an insufficient crossing time',()=>{
-  const p=page('semafor-sonor.html','?age=7-8');p.input('walk',6);p.input('cross',7);p.click('verify');assert.equal(record(p).verified,false);p.input('walk',7);p.click('verify');assert.equal(record(p).verified,true);
+  const p=page('semafor-sonor.html','?age=7-8');p.input('walk',6);p.input('cross',7);p.click('verify');assert.equal(record(p).verified,false);p.input('walk',7);p.input('mediaPrediction','Durata trebuie să fie suficientă.');p.input('mediaCaption0','Așteaptă semnalul potrivit.');p.input('mediaCaption1','Asigură-te înainte de traversare.');p.change('mediaSound0','signal');p.click('finishProduct');assert.equal(record(p).completed,true);assert.equal(record(p).verified,false);
 });
 test('new sound work survives complete backup/restore and remains separate across ages',()=>{
   const p=storyPage(),S=require('../activity-store'),backup=S.backup(p.storage),storage=new Storage();S.restore(storage,backup);const q=page('povestea-ta-melodia-mea.html','?age=7-8',storage);assert.equal(record(q).model.story,story);q.document.querySelector('[data-age="8-9"]').click();assert.equal(q.document.getElementById('storyText').value,'');q.document.querySelector('[data-age="7-8"]').click();assert.equal(q.document.getElementById('storyText').value,story);

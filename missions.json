@@ -552,9 +552,9 @@
     ],
     "durationMinutes": 30,
     "stepsShort": [
-      "Alegi un pattern.",
-      "Rulezi secvența.",
-      "Compari 2 tipare."
+      "Alegi misiune ghidată sau creație liberă.",
+      "Construiești și asculți ritmurile A și B.",
+      "Explici ce ai modificat."
     ],
     "creativePrompt": "Provocare: creează un ritm care exprimă o emoție.",
     "aliases": [],
@@ -577,9 +577,9 @@
     ],
     "durationMinutes": 30,
     "stepsShort": [
-      "Alegi personaje.",
-      "Setezi scene.",
-      "Generezi structură."
+      "Alegi scenele și sunetele.",
+      "Potrivești momentele și duratele.",
+      "La 9–10 ani testezi două ramuri."
     ],
     "creativePrompt": "",
     "aliases": [
@@ -604,9 +604,9 @@
     ],
     "durationMinutes": 30,
     "stepsShort": [
-      "Modifici valorile.",
-      "Observi și calculezi.",
-      "Construiești un mesaj STEAM."
+      "Reglezi timpii în simulare.",
+      "Observi schimbarea fazelor.",
+      "Editezi și redai două cadre."
     ],
     "creativePrompt": "Provocare: explică regula și rezultatul colegilor.",
     "aliases": [],
@@ -629,9 +629,9 @@
     ],
     "durationMinutes": 30,
     "stepsShort": [
-      "Modifici valorile.",
-      "Observi și calculezi.",
-      "Construiești un mesaj STEAM."
+      "Formulezi o predicție.",
+      "Compari datele și sunetele.",
+      "Creezi un mesaj în două cadre."
     ],
     "creativePrompt": "Provocare: explică regula și rezultatul colegilor.",
     "aliases": [],
@@ -654,9 +654,9 @@
     ],
     "durationMinutes": 30,
     "stepsShort": [
-      "Modifici valorile.",
-      "Observi și calculezi.",
-      "Construiești un mesaj STEAM."
+      "Calculezi la un debit constant.",
+      "Asculți diferența dintre cele două situații.",
+      "Creezi un mesaj animat propriu."
     ],
     "creativePrompt": "Provocare: explică regula și rezultatul colegilor.",
     "aliases": [],
@@ -679,9 +679,9 @@
     ],
     "durationMinutes": 30,
     "stepsShort": [
-      "Urmezi un algoritm ilustrat.",
-      "Testezi pașii în ROBO-CIP.",
-      "Recreezi animația în Scratch online."
+      "Repari numărul de repetiții.",
+      "Recreezi programul în Scratch.",
+      "Prezinți produsul pentru revizuire."
     ],
     "creativePrompt": "Provocare: o poveste animată despre siguranță, vreme sau economisirea apei.",
     "aliases": [],
@@ -704,9 +704,9 @@
     ],
     "durationMinutes": 30,
     "stepsShort": [
-      "Citește provocarea pentru vârsta ta.",
-      "Construiește și testează soluția.",
-      "Explică rezultatul și salvează."
+      "Asculți surse sonore distincte.",
+      "Antrenezi și compari etichetele.",
+      "Testezi exemple nefolosite la antrenare."
     ],
     "creativePrompt": "Explică ce ai schimbat și ce ai observat.",
     "aliases": [],
