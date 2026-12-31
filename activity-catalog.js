@@ -499,7 +499,7 @@ const soundActivities=[
     "tagline": "Desenezi sunete și pauze într-o partitură grafică pe care o poți asculta.",
     "bullets": [
       "Așezi sunetele pe desen.",
-      "Repeti un motiv.",
+      "Repeți un motiv.",
       "Compari două variante."
     ],
     "creative": "Creează, compară și explică alegerile tale.",

@@ -47,7 +47,7 @@ test('story completion requires 250 words and an up-to-date score; creativity st
   p.input('storyText',story.split(' ').slice(0,249).join(' '));p.click('generate');p.click('verify');assert.equal(record(p).completed,false);
 });
 test('older pupils compare two real variants of the same story and can reopen both',()=>{
-  const p=storyPage('8-9');p.click('verify');assert.equal(record(p).completed,false);p.click('keepA');p.input('tempo',100);p.click('verify');assert.equal(record(p).completed,true);
+  const p=storyPage('8-9');p.click('verify');assert.equal(record(p).completed,false);p.click('keepA');p.input('tempo',100);assert.match(p.document.getElementById('compareInfo').textContent,/B: 100 BPM/);p.click('verify');assert.equal(record(p).completed,true);
   const q=page('povestea-ta-melodia-mea.html','?age=8-9',new Storage(p.storage.data));assert.equal(q.document.getElementById('storyText').value,story);assert.equal(record(q).model.tempo,100);assert.equal(record(q).model.versionA.tempo,84);assert.equal(JSON.stringify(record(q).model.notes),JSON.stringify(record(p).model.notes));assert.equal(q.document.querySelectorAll('#scoreSvg [data-index]').length,record(q).model.notes.length);
 });
 test('score inspection edits the same event that is exported and audio downloads are real WAV files',async()=>{
@@ -61,7 +61,7 @@ test('effects require actual sources and pauses between effects rather than a de
   const p=page('studiou-efecte-sonore.html','?age=8-9');for(let i=0;i<4;i++)p.click('addEffect');p.change('sound-1','water');for(let i=0;i<4;i++)p.input('at-'+i,3);p.click('verify');assert.equal(record(p).completed,false);p.input('at-3',6);p.click('verify');assert.equal(record(p).completed,true);assert.equal(record(p).verified,false);
 });
 test('sound stories preserve edited timings, scene order and an alternate ending',()=>{
-  const p=page('povestea-care-se-aude.html','?age=9-10');p.click('addScene');p.click('addScene');for(let i=0;i<4;i++)p.input('sceneText-'+i,'Scena '+i+' schimbă aventura.');p.input('sceneCue-0',2);p.input('alternative','Robotul găsește o altă cale spre casă.');p.click('verify');assert.equal(record(p).completed,true);
+  const p=page('povestea-care-se-aude.html','?age=9-10');p.click('addScene');p.click('addScene');for(let i=0;i<4;i++)p.input('sceneText-'+i,'Scena '+i+' schimbă aventura.');p.input('sceneDuration-0',5);assert.match(p.document.getElementById('scene-time-1').textContent,/5–9 s/);p.input('sceneCue-0',2);p.input('alternative','Robotul găsește o altă cale spre casă.');p.click('verify');assert.equal(record(p).completed,true);
   const q=page('povestea-care-se-aude.html','?age=9-10',new Storage(p.storage.data));assert.equal(record(q).model.scenes.length,4);assert.equal(q.document.getElementById('sceneCue-0').value,'2');assert.match(q.document.getElementById('alternative').value,/altă cale/);
 });
 test('graphic score edits, repeats and compares a four-step motif without confusing loudness and pitch',()=>{
@@ -71,13 +71,13 @@ for(const [age,indices]of [['7-8',[3]],['8-9',[3,0]],['9-10',[3,0,6]]])test('rhy
   const p=page('depaneaza-orchestra.html','?age='+age);p.input('prediction','Cred că pașii diferiți trebuie reparați.');p.click('verify');assert.equal(record(p).verified,false);for(const i of indices)p.click('pattern-'+i);if(age==='9-10')p.input('notes','Se repetă grupul de patru pași.');p.click('verify');assert.equal(record(p).verified,true);
 });
 test('echo compares the same sound at different delays and computes round-trip distance',()=>{
-  const p=page('detectivul-ecoului.html','?age=9-10');p.change('echoAnswer','higher');p.click('verify');assert.equal(record(p).verified,false);p.change('echoAnswer','repeat');p.click('keepA');p.input('delay',.8);p.input('notes','Drumul dus și întors se împarte la doi.');p.click('verify');assert.equal(record(p).verified,true);assert.match(p.document.getElementById('echoInfo').textContent,/137\.2 m/);
+  const p=page('detectivul-ecoului.html','?age=9-10');p.change('echoAnswer','higher');p.click('verify');assert.equal(record(p).verified,false);p.change('echoAnswer','repeat');p.click('keepA');p.input('delay',.8);assert.match(p.document.getElementById('echoCompare').textContent,/Acum: 0.8 s/);p.input('notes','Drumul dus și întors se împarte la doi.');p.click('verify');assert.equal(record(p).verified,true);assert.match(p.document.getElementById('echoInfo').textContent,/137\.2 m/);
 });
 test('school sound map stores editable locations and a quiet place rather than an empty map',()=>{
   const p=page('harta-sonora.html');p.click('verify');assert.equal(record(p).completed,false);p.change('zoneSound','steps');p.click('zone-coridor');p.change('zoneSound','door');p.click('zone-biblioteca');const quiet=p.document.getElementById('quiet');quiet.checked=true;quiet.dispatchEvent(new p.context.Event('change',{bubbles:true}));p.click('verify');assert.equal(record(p).completed,true);assert.equal(record(p).verified,false);
 });
 test('robot event rules are tested and rule edits invalidate previous trials',async()=>{
-  const p=page('robotul-cu-reactii-sonore.html','?age=8-9');for(const [i,sound]of ['paper','water','bell'].entries()){p.change('ruleSound-'+i,sound);p.input('ruleCaption-'+i,['Ajută-mă!','Am găsit!','Obstacol!'][i]);}for(const event of ['help','found','obstacle']){p.click('test-'+event);await tick();}p.click('verify');assert.equal(record(p).completed,true);p.change('ruleSound-0','door');assert.equal(record(p).completed,false);assert.equal(record(p).model.tested.length,0);
+  const p=page('robotul-cu-reactii-sonore.html','?age=8-9');for(const [i,sound]of ['paper','water','bell'].entries()){p.change('ruleSound-'+i,sound);p.input('ruleCaption-'+i,['Ajută-mă!','Am găsit!','Obstacol!'][i]);}for(const event of ['help','found','obstacle']){p.click('test-'+event);await tick();}p.click('verify');assert.equal(record(p).completed,true);p.change('ruleSound-0','door');assert.equal(record(p).completed,false);assert.equal(record(p).model.tested.length,0);assert.match(p.document.getElementById('testedEvents').textContent,/0\/3/);
 });
 test('audio unavailable gives actionable feedback and leaves the editors usable',async()=>{
   const p=storyPage();p.click('play');await tick();assert.match(p.document.getElementById('feedback').textContent,/browser.*audio/);p.input('tempo',95);assert.equal(record(p).model.tempo,95);assert.deepEqual(p.errors,[]);
