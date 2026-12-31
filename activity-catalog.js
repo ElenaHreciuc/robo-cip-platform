@@ -458,6 +458,138 @@ const modules={
     ]
   }
 };
+const soundActivities=[
+  {
+    "missionId": "studiou-efecte-sonore",
+    "pill": "Studioul de efecte sonore",
+    "miniLabel": "Timbru · durată · intensitate",
+    "image": "/assets/img/robo_programare.png",
+    "tagline": "Construiești o secvență din efecte sonore, obiecte și pauze.",
+    "bullets": [
+      "Alegi și editezi efectele.",
+      "Asculți secvența.",
+      "Compari și explici alegerile."
+    ],
+    "creative": "Creează, compară și explică alegerile tale.",
+    "pageHref": "/resources/studiou-efecte-sonore.html",
+    "resources": [],
+    "durationMinutes": 30
+  },
+  {
+    "missionId": "povestea-care-se-aude",
+    "pill": "Povestea care se aude",
+    "miniLabel": "Scene · sincronizare",
+    "image": "/assets/img/robo_programare.png",
+    "tagline": "Regizezi scene și sincronizezi efectele sonore cu acțiunile.",
+    "bullets": [
+      "Construiești scenele.",
+      "Potrivești momentele sonore.",
+      "Încerci un final alternativ."
+    ],
+    "creative": "Creează, compară și explică alegerile tale.",
+    "pageHref": "/resources/povestea-care-se-aude.html",
+    "resources": [],
+    "durationMinutes": 30
+  },
+  {
+    "missionId": "desene-care-canta",
+    "pill": "Desene care cântă",
+    "miniLabel": "Înălțime · timp · reprezentare",
+    "image": "/assets/img/robo_programare.png",
+    "tagline": "Desenezi sunete și pauze într-o partitură grafică pe care o poți asculta.",
+    "bullets": [
+      "Așezi sunetele pe desen.",
+      "Repeti un motiv.",
+      "Compari două variante."
+    ],
+    "creative": "Creează, compară și explică alegerile tale.",
+    "pageHref": "/resources/desene-care-canta.html",
+    "resources": [],
+    "durationMinutes": 30
+  },
+  {
+    "missionId": "depaneaza-orchestra",
+    "pill": "Depanează orchestra",
+    "miniLabel": "Predicție · ritm · depanare",
+    "image": "/assets/img/robo_programare.png",
+    "tagline": "Găsești și repari lovituri sau pauze schimbate într-un ritm.",
+    "bullets": [
+      "Scrii predicția.",
+      "Asculți și repari.",
+      "Explici regula."
+    ],
+    "creative": "Creează, compară și explică alegerile tale.",
+    "pageHref": "/resources/depaneaza-orchestra.html",
+    "resources": [],
+    "durationMinutes": 30
+  },
+  {
+    "missionId": "detectivul-ecoului",
+    "pill": "Detectivul ecoului",
+    "miniLabel": "Sunet · reflecție · întârziere",
+    "image": "/assets/img/robo_programare.png",
+    "tagline": "Explorezi ecoul și compari întârzierile aceluiași sunet.",
+    "bullets": [
+      "Reglezi întârzierea.",
+      "Compari două variante.",
+      "Explici ce se repetă."
+    ],
+    "creative": "Creează, compară și explică alegerile tale.",
+    "pageHref": "/resources/detectivul-ecoului.html",
+    "resources": [],
+    "durationMinutes": 30
+  },
+  {
+    "missionId": "harta-sonora",
+    "pill": "Harta sonoră a școlii",
+    "miniLabel": "Hartă · mediu · observație",
+    "image": "/assets/img/robo_programare.png",
+    "tagline": "Construiești hărți sonore pentru pauză și pentru timpul orei.",
+    "bullets": [
+      "Așezi sunetele pe hartă.",
+      "Marchezi un loc liniștit.",
+      "Propui o îmbunătățire."
+    ],
+    "creative": "Creează, compară și explică alegerile tale.",
+    "pageHref": "/resources/harta-sonora.html",
+    "resources": [],
+    "durationMinutes": 30
+  },
+  {
+    "missionId": "robotul-cu-reactii-sonore",
+    "pill": "Robotul cu reacții sonore",
+    "miniLabel": "Evenimente · condiții · semnale",
+    "image": "/assets/img/robo_programare.png",
+    "tagline": "Programezi sunete și mesaje pentru trei evenimente ale unui joc.",
+    "bullets": [
+      "Construiești regulile.",
+      "Testezi fiecare eveniment.",
+      "Încerci jocul cu un coleg."
+    ],
+    "creative": "Creează, compară și explică alegerile tale.",
+    "pageHref": "/resources/robotul-cu-reactii-sonore.html",
+    "resources": [],
+    "durationMinutes": 30
+  },
+  {
+    "missionId": "povestea-ta-melodia-mea",
+    "pill": "Povestea ta – Melodia mea",
+    "miniLabel": "250 de cuvinte · cvintă · partitură",
+    "image": "/assets/img/robo_programare.png",
+    "tagline": "Scrii o poveste de 250 de cuvinte și creezi o melodie simplă cu partitură și explicații muzicale.",
+    "bullets": [
+      "Scrii povestea și alegi trei momente.",
+      "Generezi și modifici melodia.",
+      "Urmărești partitura și compari variante."
+    ],
+    "creative": "Creează, compară și explică alegerile tale.",
+    "pageHref": "/resources/povestea-ta-melodia-mea.html",
+    "resources": [],
+    "durationMinutes": 60
+  }
+];
+modules['programare-vizuala'].items.push(...soundActivities);
+modules['programare-vizuala'].subtitle='Creezi efecte sonore, povești animate, desene muzicale și melodii cu partitură.';
 const aliases={
   "copy-paste-logic": "transformari-cuvinte",
   "povestea-algoritmului": "constructor-povesti",
@@ -505,7 +637,7 @@ const ages=['7-8','8-9','9-10'];
 const items=Object.entries(modules).flatMap(([moduleId,mod])=>mod.items.map(item=>({...item,moduleId,title:item.pill})));
 function resolve(id,moduleId){if(id==='masina-transformari'&&moduleId==='algoritmi-lingvistici')id='transformari-cuvinte';return items.find(x=>x.missionId===(aliases[id]||id))||null}
 function link(item,age){const u=new URL(item.pageHref,'https://inventopia.local');u.searchParams.set('moduleId',item.moduleId);u.searchParams.set('missionId',item.missionId);u.searchParams.set('age',ages.includes(age)?age:ages[0]);return u.pathname+u.search}
-function missions(){return items.map(x=>({id:x.missionId,moduleId:x.moduleId,title:x.title,ageRange:'7–10 ani',ageTracks:ages,durationMinutes:30,stepsShort:x.bullets,creativePrompt:x.creative,aliases:Object.keys(aliases).filter(a=>aliases[a]===x.missionId),resources:[{label:x.title,url:x.pageHref}]}))}
+function missions(){return items.map(x=>({id:x.missionId,moduleId:x.moduleId,title:x.title,ageRange:'7–10 ani',ageTracks:ages,durationMinutes:x.durationMinutes||30,stepsShort:x.bullets,creativePrompt:x.creative,aliases:Object.keys(aliases).filter(a=>aliases[a]===x.missionId),resources:[{label:x.title,url:x.pageHref}]}))}
 const api={modules,items,aliases,workshops,ages,resolve,link,missions};
 if(typeof module==='object'&&module.exports)module.exports=api;else g.InventopiaCatalog=api;
 })(typeof window==='object'?window:globalThis);

@@ -31,6 +31,10 @@ Salvarea este **locală, în browserul dispozitivului**, și nu constituie sincr
 
 ## Verificări
 
-`npm test` include pornirea celor 84 de combinații misiune–vârstă în mediul DOM de test, restaurarea modelelor, rezultate corecte și greșite, limitele navigării, clasificare ambiguă, export/restaurare, erori de stocare, compatibilitatea parcursului existent și verificarea rutelor HTTP. Aceste teste nu înlocuiesc inspecția vizuală în browser.
+`npm test` include pornirea celor 108 combinații misiune–vârstă în mediul DOM de test, restaurarea modelelor, rezultate corecte și greșite, limitele navigării, clasificare ambiguă, export/restaurare, erori de stocare, compatibilitatea parcursului existent și verificarea rutelor HTTP. Aceste teste nu înlocuiesc inspecția vizuală în browser.
 
 Modelele științifice sunt educaționale și simplificate. Imaginile de hartă, serviciile meteo, Scratch și GeoGebra necesită conexiune pentru conținutul lor extern; exercițiile, modelele locale și salvarea nu solicită cameră sau microfon. Modelul geometric local este disponibil și când GeoGebra nu se încarcă.
+
+## Ateliere creative cu sunete
+
+Modulul Sunete și Animații include 15 activități, dintre care opt ateliere creative noi. Descrierea produselor, progresia pe vârste și modelul comun pentru melodie/partitură sunt în [docs/ATELIERE_SUNETE.md](docs/ATELIERE_SUNETE.md).

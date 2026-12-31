@@ -716,5 +716,205 @@
         "url": "/resources/orchestra-inteligenta.html"
       }
     ]
+  },
+  {
+    "id": "studiou-efecte-sonore",
+    "moduleId": "programare-vizuala",
+    "title": "Studioul de efecte sonore",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Alegi și editezi efectele.",
+      "Asculți secvența.",
+      "Compari și explici alegerile."
+    ],
+    "creativePrompt": "Creează, compară și explică alegerile tale.",
+    "aliases": [],
+    "resources": [
+      {
+        "label": "Studioul de efecte sonore",
+        "url": "/resources/studiou-efecte-sonore.html"
+      }
+    ]
+  },
+  {
+    "id": "povestea-care-se-aude",
+    "moduleId": "programare-vizuala",
+    "title": "Povestea care se aude",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Construiești scenele.",
+      "Potrivești momentele sonore.",
+      "Încerci un final alternativ."
+    ],
+    "creativePrompt": "Creează, compară și explică alegerile tale.",
+    "aliases": [],
+    "resources": [
+      {
+        "label": "Povestea care se aude",
+        "url": "/resources/povestea-care-se-aude.html"
+      }
+    ]
+  },
+  {
+    "id": "desene-care-canta",
+    "moduleId": "programare-vizuala",
+    "title": "Desene care cântă",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Așezi sunetele pe desen.",
+      "Repeti un motiv.",
+      "Compari două variante."
+    ],
+    "creativePrompt": "Creează, compară și explică alegerile tale.",
+    "aliases": [],
+    "resources": [
+      {
+        "label": "Desene care cântă",
+        "url": "/resources/desene-care-canta.html"
+      }
+    ]
+  },
+  {
+    "id": "depaneaza-orchestra",
+    "moduleId": "programare-vizuala",
+    "title": "Depanează orchestra",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Scrii predicția.",
+      "Asculți și repari.",
+      "Explici regula."
+    ],
+    "creativePrompt": "Creează, compară și explică alegerile tale.",
+    "aliases": [],
+    "resources": [
+      {
+        "label": "Depanează orchestra",
+        "url": "/resources/depaneaza-orchestra.html"
+      }
+    ]
+  },
+  {
+    "id": "detectivul-ecoului",
+    "moduleId": "programare-vizuala",
+    "title": "Detectivul ecoului",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Reglezi întârzierea.",
+      "Compari două variante.",
+      "Explici ce se repetă."
+    ],
+    "creativePrompt": "Creează, compară și explică alegerile tale.",
+    "aliases": [],
+    "resources": [
+      {
+        "label": "Detectivul ecoului",
+        "url": "/resources/detectivul-ecoului.html"
+      }
+    ]
+  },
+  {
+    "id": "harta-sonora",
+    "moduleId": "programare-vizuala",
+    "title": "Harta sonoră a școlii",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Așezi sunetele pe hartă.",
+      "Marchezi un loc liniștit.",
+      "Propui o îmbunătățire."
+    ],
+    "creativePrompt": "Creează, compară și explică alegerile tale.",
+    "aliases": [],
+    "resources": [
+      {
+        "label": "Harta sonoră a școlii",
+        "url": "/resources/harta-sonora.html"
+      }
+    ]
+  },
+  {
+    "id": "robotul-cu-reactii-sonore",
+    "moduleId": "programare-vizuala",
+    "title": "Robotul cu reacții sonore",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 30,
+    "stepsShort": [
+      "Construiești regulile.",
+      "Testezi fiecare eveniment.",
+      "Încerci jocul cu un coleg."
+    ],
+    "creativePrompt": "Creează, compară și explică alegerile tale.",
+    "aliases": [],
+    "resources": [
+      {
+        "label": "Robotul cu reacții sonore",
+        "url": "/resources/robotul-cu-reactii-sonore.html"
+      }
+    ]
+  },
+  {
+    "id": "povestea-ta-melodia-mea",
+    "moduleId": "programare-vizuala",
+    "title": "Povestea ta – Melodia mea",
+    "ageRange": "7–10 ani",
+    "ageTracks": [
+      "7-8",
+      "8-9",
+      "9-10"
+    ],
+    "durationMinutes": 60,
+    "stepsShort": [
+      "Scrii povestea și alegi trei momente.",
+      "Generezi și modifici melodia.",
+      "Urmărești partitura și compari variante."
+    ],
+    "creativePrompt": "Creează, compară și explică alegerile tale.",
+    "aliases": [],
+    "resources": [
+      {
+        "label": "Povestea ta – Melodia mea",
+        "url": "/resources/povestea-ta-melodia-mea.html"
+      }
+    ]
   }
 ]
