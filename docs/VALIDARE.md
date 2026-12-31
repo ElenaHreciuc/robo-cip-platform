@@ -1,9 +1,11 @@
 # Verificarea actualizării – 31 decembrie 2026
 
 - Catalog: 36 de misiuni; modulul Sunete și Animații: 15 activități.
-- `npm test`: 219 teste trecute, fără eșecuri. Sunt incluse cele 108 combinații misiune–vârstă și 17 verificări noi pentru activitățile sonore inițiale.
+- `npm test`: 222 teste trecute, fără eșecuri. Sunt incluse cele 108 combinații misiune–vârstă și 20 de verificări noi pentru activitățile sonore inițiale.
 - Au fost verificate numeric ordinea fazelor și momentul semnalelor, anularea temporizărilor, creșterea densității sonore pentru precipitații, oprirea sunetului apei, consumul evitat, ramificațiile poveștii și diferența dintre probele de antrenare și de test.
 - Produsele creative sunt completate pentru revizuire, fără evaluare automată a coerenței, originalității sau expresivității. Verificarea modelului Scratch nu validează proiectul extern.
+- Progresul, autoevaluarea și stelele din modul sunt afișate pentru vârsta selectată; rezumatul scenelor se actualizează în timpul editării.
+- Browser, aplicația publicată: selectorul de vârstă și cele șapte legături rapide, pornirea ritmului și cele două ramuri ale poveștii animate.
 - Datele și notițele vechi sunt păstrate la redeschidere; noile produse sunt completate folosind instrumentele adăugate.
 
 Verificările automate folosesc un DOM și o interfață audio substituită pentru a controla timpii și a inspecta parametrii. Nu certifică dispozitive fizice Android/iOS sau vocile instalate în acestea.

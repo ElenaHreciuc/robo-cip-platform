@@ -91,9 +91,22 @@
 
   let state = loadState(moduleId);
 
-  const ageTrack = new URL(window.location.href).searchParams.get("age") || (()=>{try{return localStorage.getItem("roboCip:ageTrack")}catch{return null}})() || "7-8";
+  const requestedAge = new URL(window.location.href).searchParams.get("age") || (()=>{try{return localStorage.getItem("roboCip:ageTrack")}catch{return null}})();
+  const ageTrack = ["7-8", "8-9", "9-10"].includes(requestedAge) ? requestedAge : "7-8";
   const ageLabels = {"7-8":"7–8 ani · Descopăr","8-9":"8–9 ani · Construiesc","9-10":"9–10 ani · Investighez"};
   const selectedAgeLabel = ageLabels[ageTrack] || ageLabels["7-8"];
+
+  function missionState(missionId) {
+    const legacy = state.missions[missionId];
+    const scoped = state.missionAges?.[ageTrack]?.[missionId];
+    const ms = { done: false, stars: 0, ...(scoped || (legacy && (!legacy.age || legacy.age === ageTrack) ? legacy : {})), age: ageTrack };
+    const r = InventopiaStore.read(localStorage, InventopiaStore.prefix + missionId + ":" + ageTrack, null);
+    if (r?.version === 1 && r.id === missionId && r.age === ageTrack) {
+      ms.done = r.completed === true || ms.selfDone === true;
+      ms.verified = r.completed === true && r.verified === true;
+    }
+    return ms;
+  }
 
   function renderHero() {
     $("module-title").textContent = moduleDef.title;
@@ -110,7 +123,7 @@
     const total = moduleDef.items.length;
     let doneCount = 0, starSum = 0;
     for (const it of moduleDef.items) {
-      const ms = state.missions[it.missionId];
+      const ms = missionState(it.missionId);
       if (ms?.done) doneCount++;
       starSum += clampInt(ms?.stars ?? 0, 0, 3);
     }
@@ -141,8 +154,12 @@
   let modalMissionId = null;
 
   function ensureMissionState(missionId) {
-    if (!state.missions[missionId]) state.missions[missionId] = { done: false, stars: 0, updatedAt: nowIso() };
-    return state.missions[missionId];
+    if (!InventopiaStore.object(state.missionAges)) state.missionAges = {};
+    if (!InventopiaStore.object(state.missionAges[ageTrack])) state.missionAges[ageTrack] = {};
+    const ms = missionState(missionId);
+    state.missionAges[ageTrack][missionId] = ms;
+    state.missions[missionId] = ms;
+    return ms;
   }
 
   function closeModal() {
@@ -157,7 +174,7 @@
   function renderModalStars() {
     const row = $("modal-stars");
     row.innerHTML = "";
-    const ms = state.missions[modalMissionId] || { done: false, stars: 0 };
+    const ms = missionState(modalMissionId);
     const current = clampInt(ms.stars ?? 0, 0, 3);
 
     for (let n = 0; n <= 3; n++) {
@@ -172,7 +189,7 @@
   }
 
   function renderModalStatus() {
-    const ms = state.missions[modalMissionId] || { done: false, stars: 0 };
+    const ms = missionState(modalMissionId);
     const stars = clampInt(ms.stars ?? 0, 0, 3);
     const starsText = stars ? "★".repeat(stars) : "—";
     $("modal-status").textContent = `${ms.verified ? "Verificat în activitate" : ms.done ? "Completat · autoevaluare" : "În lucru"} · ${starsText}`;
@@ -255,7 +272,7 @@
     grid.innerHTML = "";
 
     for (const item of moduleDef.items) {
-      const ms = state.missions[item.missionId] || { done: false, stars: 0 };
+      const ms = missionState(item.missionId);
       const stars = clampInt(ms.stars ?? 0, 0, 3);
       const starsText = stars ? "★".repeat(stars) : "—";
       const doneText = ms.verified ? "Verificat în activitate" : ms.done ? "Completat · autoevaluare" : "În lucru";
@@ -312,10 +329,10 @@
   }
 
   function renderAll() {
-    for(const it of moduleDef.items){const r=InventopiaStore.read(localStorage,InventopiaStore.prefix+it.missionId+":"+ageTrack,null);if(!r&&state.missions[it.missionId]?.source==="activity"&&state.missions[it.missionId]?.age!==ageTrack){state.missions[it.missionId]={...state.missions[it.missionId],done:false,verified:false};}if(r&&r.version===1&&r.id===it.missionId)state.missions[it.missionId]={...(state.missions[it.missionId]||{}),done:r.completed===true||state.missions[it.missionId]?.selfDone===true,verified:r.verified===true};}
     renderHero();
     renderProgress();
     renderCards();
+    if (modalMissionId) { renderModalStars(); renderModalStatus(); }
   }
 
   function init() {
