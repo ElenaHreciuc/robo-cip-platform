@@ -3,7 +3,8 @@
 Platforma educațională a Elenei M. Hreciuc. Slogan: **Descoperă. Construiește. Investighează.**
 
 - Intrare: `/inventopia` — Profesor / Elev / Părinte.
-- Toate activitățile elevilor: `/activitati.html` — **28 de misiuni**, pe cele trei grupe 7–8, 8–9, 9–10 ani, și **5 ateliere cu 15 provocări deschise**.
+- Toate activitățile elevilor: `/activitati.html` — **36 de misiuni**, pe cele trei grupe 7–8, 8–9, 9–10 ani, și **5 ateliere cu 15 provocări deschise**.
+- Activități gratuite: `/gratuit`. Oferta pentru adulți: `/acces`. Inițial, previzualizare fără plăți.
 - Portofoliu, export complet și restaurare: `/portofolio.html`.
 - Profesor: `/teacher`; resursele de planificare, observațiile și rapoartele sunt protejate de autentificarea existentă.
 
@@ -15,7 +16,7 @@ npm test
 npm start
 ```
 
-Serverul Express ascultă pe `process.env.PORT` și pe `0.0.0.0`. `DATABASE_URL` este opțional pentru activitățile publice; conturile existente au în continuare integrarea separată cu PostgreSQL. Nu sunt necesare modificări ale bazei de date pentru misiuni.
+Serverul Express ascultă pe `process.env.PORT` și pe `0.0.0.0`. `DATABASE_URL` este opțional pentru activitățile publice în previzualizare. Când este configurat, schema se inițializează tranzacțional înaintea pornirii serverului; include conturile, sesiunile persistente și noile tabele de licențiere. Nu se șterg date existente.
 
 ## Catalog unic
 
@@ -39,4 +40,10 @@ Modelele științifice sunt educaționale și simplificate. Imaginile de hartă,
 
 Modulul Sunete și Animații include 15 activități, dintre care opt ateliere creative noi. Descrierea produselor, progresia pe vârste și modelul comun pentru melodie/partitură sunt în [docs/ATELIERE_SUNETE.md](docs/ATELIERE_SUNETE.md).
 
-Actualizarea activităților inițiale adaugă simulări sonore, editor de două cadre, povești cu ramificații, distincția model–proiect Scratch și exemple sonore noi pentru clasificare. Accesul rapid afișează separat cele șapte ateliere creative. Validare: 219 teste trecute; detalii în [docs/VALIDARE.md](docs/VALIDARE.md).
+Actualizarea activităților inițiale adaugă simulări sonore, editor de două cadre, povești cu ramificații, distincția model–proiect Scratch și exemple sonore noi pentru clasificare. Accesul rapid afișează separat cele șapte ateliere creative. Detalii în [docs/VALIDARE.md](docs/VALIDARE.md).
+
+## Acces și monetizare
+
+Oferta de lansare: o activitate gratuită din fiecare modul, module complete la 49 lei și acces complet la 129 lei pentru 12 luni. Diferența la extindere se calculează pe server, păstrând expirarea inițială. Datele de lucru și exportul local rămân accesibile după expirare. Configurația implicită este `preview`; magazinul și conturile trebuie conectate și verificate înainte de activarea vânzării.
+
+Implementarea, configurația, pașii de activare și limitele verificării sunt în [docs/MONETIZARE.md](docs/MONETIZARE.md). Exemple fără secrete: [.env.example](.env.example).

@@ -1,3 +1,13 @@
+# Oferta și accesul Inventopia – 1 ianuarie 2027
+
+- `npm test`: 238 de teste trecute, fără eșecuri; 16 teste noi pentru oferta și mecanismul de licențiere.
+- `/gratuit`: câte o activitate completă din cele patru module, cu legături pentru toate grupele de vârstă.
+- `/acces`: module de 49 lei și acces complet la 129 lei; previzualizare fără plăți active.
+- Executare SQL în `pg-mem` și verificări HTTP: activare după plată verificată, diferențe de 80/31 lei, expirare păstrată la extindere, sesiuni persistente, maximum două profiluri proprii, separarea familiilor, adrese directe și aliasuri, notificări invalide, duplicate și rambursări înainte/după plată. Identificatorii mari Shopify rămân exacți.
+- Nu au fost efectuate cumpărături reale. Confirmarea e-mailurilor și activarea comercială necesită conectarea și verificarea serviciilor externe. Detalii și limite: [MONETIZARE.md](MONETIZARE.md).
+
+---
+
 # Verificarea actualizării – 31 decembrie 2026
 
 - Catalog: 36 de misiuni; modulul Sunete și Animații: 15 activități.

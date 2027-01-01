@@ -83,7 +83,47 @@ CREATE INDEX IF NOT EXISTS idx_class_school ON classes(institution_id);
 CREATE INDEX IF NOT EXISTS idx_membership_school ON school_memberships(institution_id);
 CREATE INDEX IF NOT EXISTS idx_portfolio_learner ON portfolios(learner_id);
 CREATE INDEX IF NOT EXISTS idx_progress_learner ON activity_progress(learner_id);
+CREATE TABLE IF NOT EXISTS account_sessions (
+ token_hash text PRIMARY KEY,
+ account_id uuid NOT NULL REFERENCES accounts(id) ON DELETE CASCADE,
+ expires_at timestamptz NOT NULL
+);
+CREATE TABLE IF NOT EXISTS inventopia_orders (
+ id uuid PRIMARY KEY,
+ account_id uuid NOT NULL REFERENCES accounts(id),
+ target text NOT NULL,
+ amount_minor integer NOT NULL CHECK(amount_minor>0),
+ variant_id text NOT NULL,
+ period_id uuid NOT NULL,
+ period_expires_at timestamptz,
+ status text NOT NULL DEFAULT 'pending' CHECK(status IN ('pending','paid','review','refund_hold')),
+ provider_order_id text UNIQUE,
+ created_at timestamptz NOT NULL DEFAULT now(),
+ paid_at timestamptz
+);
+CREATE TABLE IF NOT EXISTS inventopia_licenses (
+ id uuid PRIMARY KEY DEFAULT gen_random_uuid(),
+ order_id uuid UNIQUE NOT NULL REFERENCES inventopia_orders(id),
+ account_id uuid NOT NULL REFERENCES accounts(id),
+ period_id uuid NOT NULL,
+ scope text NOT NULL,
+ amount_minor integer NOT NULL CHECK(amount_minor>0),
+ status text NOT NULL DEFAULT 'active' CHECK(status IN ('active','refund_hold')),
+ starts_at timestamptz NOT NULL,
+ expires_at timestamptz NOT NULL CHECK(expires_at>starts_at)
+);
+CREATE TABLE IF NOT EXISTS inventopia_license_seats (
+ license_id uuid NOT NULL REFERENCES inventopia_licenses(id) ON DELETE CASCADE,
+ learner_id uuid NOT NULL REFERENCES learner_profiles(id) ON DELETE CASCADE,
+ PRIMARY KEY(license_id,learner_id)
+);
+CREATE TABLE IF NOT EXISTS inventopia_refund_orders (
+ provider_order_id text PRIMARY KEY,
+ received_at timestamptz NOT NULL DEFAULT now()
+);
+CREATE INDEX IF NOT EXISTS idx_inventopia_license_owner ON inventopia_licenses(account_id);
+CREATE INDEX IF NOT EXISTS idx_inventopia_license_period ON inventopia_licenses(period_id);
 `;
 const pool=process.env.DATABASE_URL?new Pool({connectionString:process.env.DATABASE_URL,max:5,connectionTimeoutMillis:5000,ssl:process.env.PGSSLMODE==="require"?{rejectUnauthorized:false}:undefined}):null;
 async function initialize(){if(!pool){console.warn("[db] DATABASE_URL absent; database initialization skipped");return false}const client=await pool.connect();try{await client.query("BEGIN");await client.query(SCHEMA);await client.query("COMMIT");console.log("[db] PostgreSQL schema initialized");return true}catch(err){await client.query("ROLLBACK");throw err}finally{client.release()}}
-module.exports={pool,initialize};
+module.exports={pool,initialize,schema:SCHEMA};
